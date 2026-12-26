@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16">
+<path d="M4.221 1.715L4.211 1.715 3.553 2.029 3.421 1.423 4.338 1 5 1 5 4.445 4.221 4.445Z" fill="#3f3f3f"/>
+<path d="M3.557 9.504L3.557 9.016 3.996 8.618C4.754 7.94 5.121 7.553 5.125 7.15 5.125 6.869 4.962 6.647 4.565 6.647 4.267 6.647 4.008 6.796 3.828 6.928L3.599 6.355C3.855 6.16 4.262 6 4.723 6 5.507 6 5.932 6.456 5.932 7.082 5.932 7.659 5.518 8.12 5.014 8.565L4.697 8.831 4.697 8.841 6 8.841 6 9.504Z" fill="#3f3f3f"/>
+<path d="M3.731 13.714C3.875 13.793 4.203 13.925 4.531 13.925 4.951 13.925 5.162 13.724 5.162 13.469 5.162 13.126 4.823 12.971 4.474 12.971L4.145 12.971 4.145 12.393 4.458 12.393C4.727 12.393 5.067 12.288 5.067 11.996 5.067 11.79 4.902 11.636 4.558 11.636 4.277 11.636 3.98 11.757 3.842 11.843L3.677 11.259C3.884 11.127 4.293 11 4.744 11 5.475 11 5.883 11.387 5.883 11.859 5.883 12.224 5.677 12.516 5.252 12.659L5.252 12.67C5.666 12.744 6 13.056 6 13.512 6 14.117 5.463 14.562 4.589 14.562 4.145 14.562 3.768 14.444 3.567 14.323Z" fill="#3f3f3f"/>
+<path d="M7.704 2.336L13.629 2.336" fill="none" stroke="#000" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+<path d="M7.704 7.285L13.629 7.285" fill="none" stroke="#000" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+<path d="M7.704 12.603L12.302 12.603" fill="none" stroke="#000" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+<path d="M7.704 3L13.629 3" fill="none" stroke="#999" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+<path d="M7.704 7.948L13.629 7.948" fill="none" stroke="#999" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+<path d="M7.704 13.266L12.302 13.266" fill="none" stroke="#999" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+</svg>

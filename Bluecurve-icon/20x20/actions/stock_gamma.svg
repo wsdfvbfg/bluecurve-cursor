@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="20" height="20" viewBox="0 0 20 20">
+<defs>
+<linearGradient id="g1" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-12.18021 -12.18021 12.18021 -12.18021 16.1857 16.2347)"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#dcddde"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-8.74214 0 0 -8.74214 14.7441 15.4706)"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient>
+<linearGradient id="g3" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0 9.38473 -9.38473 0 4.6758 4.3668)"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient>
+</defs>
+<path d="M17.482 17.505L2.468 17.505 2.468 2.491 17.482 2.491Z" fill="#9c9c9c" stroke="#858585" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M17.482 17.505L2.468 17.505 2.468 2.491 17.482 2.491Z" fill="#fff"/>
+<path d="M3.352 17.505L17.482 17.505 17.482 3.427 3.352 3.427Z" fill="url(#g1)"/>
+<path d="M6.002 4.367L15.713 4.367 15.713 14.228 6.002 14.228Z" fill="#808080"/>
+<path d="M6.951 5.411L15.713 5.411 15.713 14.228 6.951 14.228Z" fill="#ababab"/>
+<path d="M6.002 15.94L15.715 15.94 15.715 15.002 6.002 15.002Z" fill="url(#g2)"/>
+<path d="M4.234 14.689L5.118 14.689 5.118 4.366 4.234 4.366Z" fill="url(#g3)"/>
+<g opacity="0.25">
+<path d="M9.092 4.369L9.092 14.224" fill="none" stroke="#fff" stroke-width="1" stroke-miterlimit="1"/>
+<path d="M12.628 4.369L12.628 14.224" fill="none" stroke="#fff" stroke-width="1" stroke-miterlimit="1"/>
+<path d="M15.28 7.657L6.01 7.657" fill="none" stroke="#fff" stroke-width="1" stroke-miterlimit="1"/>
+<path d="M15.28 11.412L6.01 11.412" fill="none" stroke="#fff" stroke-width="1" stroke-miterlimit="1"/>
+</g>
+<path d="M6.184 14.229C6.898 13.888 10.107 12.324 12.11 10.118 14.447 7.534 15.348 4.733 15.348 4.733" fill="none" stroke="#000" stroke-width="0.75" stroke-miterlimit="1"/>
+</svg>

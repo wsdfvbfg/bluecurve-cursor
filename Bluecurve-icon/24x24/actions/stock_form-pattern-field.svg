@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24" height="24" viewBox="0 0 24 24">
+<defs>
+<radialGradient id="g1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0 4.64684 4.64684 0 2.7463 9.8959)"><stop offset="0" stop-color="#328e36"/><stop offset="1" stop-color="#00cd00"/></radialGradient>
+<radialGradient id="g2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(2.52018 0 0 2.52018 3.3342 10.4114)"><stop offset="0" stop-color="#c9ffc9"/><stop offset="0.809" stop-color="#00cd00"/><stop offset="1" stop-color="#00cd00"/></radialGradient>
+<radialGradient id="g3" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0 4.42803 4.42803 0 1.3737 13.2099)"><stop offset="0" stop-color="#c9ffc9"/><stop offset="0.809" stop-color="#00cd00"/><stop offset="1" stop-color="#00cd00"/></radialGradient>
+</defs>
+<path d="M19.998 17L19.998 9 18.998 9 5 9 5 16 5 17Z" fill="#555"/>
+<path d="M19.998 17L19.998 9 18.998 9 5 9 5 16 5 17 19.998 17Z" fill="none" stroke="#555" stroke-width="2"/>
+<path d="M5 9L20 9 20 16.998 5 16.998Z" fill="#c0c0c0"/>
+<path d="M6 10L19.999 10 19.999 16.999 6 16.999Z" fill="#fff"/>
+<path d="M2.943 11.603L2.943 13.655 2.943 15 5.984 12.612 2.943 10.223Z" fill="url(#g1)"/>
+<path d="M2.943 13.654L2.943 15 5.984 12.612 2.943 10.222 2.943 11.603 2.943 13.654Z" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M2.943 11.603L2.943 13.655 2.943 15 5.984 12.612 2.943 10.223Z" fill="url(#g2)"/>
+<path d="M2.943 11.603L2.943 13.055 3.199 13.427 3.199 14.508 5.79 12.46 4.189 11.202 2.943 10.45Z" fill="url(#g3)"/>
+</svg>

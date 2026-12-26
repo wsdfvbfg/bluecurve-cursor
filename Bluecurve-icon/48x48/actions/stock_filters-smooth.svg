@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48">
+<defs>
+<radialGradient id="g1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(16.57138 0 0 16.57138 26.763 31.0135)"><stop offset="0" stop-color="#b7e9ff"/><stop offset="0.0899" stop-color="#b7e9ff"/><stop offset="1" stop-color="#4c8bca"/></radialGradient>
+<radialGradient id="g2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(10.01491 0 0 10.01491 27.7829 30.8131)"><stop offset="0" stop-color="#b7e9ff"/><stop offset="0.0899" stop-color="#b7e9ff"/><stop offset="1" stop-color="#4c8bca"/></radialGradient>
+</defs>
+<g opacity="0.3">
+<image x="18" y="27" width="25" height="18" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABkAAAASCAYAAACuLnWgAAAByklEQVR4nJ3V20sVURQG8N+2OYi3iowyKiXpgkU+RS/1/79FL4GBUUEXitLsouE5elYPe41N5YnRBcNc9uzvW5dvrV0iwmmslFLaRwTEBLByUpIEn0KDaZzBIfYxiojxqUk64APM4QIuYxa7eI9P+BkRhyciOQZ8Ecu4hTs4j894gqd4i71uRM0pwe/n/VpG8iUjKxjiXSll2NboWJJSSgs+PwF8Ob/PqTU5nw59x0d8xY5aqz9JOt7P4BJu4PYE8EH+2+65gjU8xxvsllLGERFNh6D1fiE3rONhblyZAN7aVEa9kg69wBZGOGw6BK33q7iXBOtJOD8B/MjHXF/Ezbxe40cpZdxkigZJ8ACPkmQ1v838B7xrUxnpdVV1z9T6DNt0TeNqev84w17oeN/HiiqCOVUIs/lemlxscC6JlvK5XetrgQO1MXewp6oruuoa509DtWB9UtQlGGIbL1WFfVBHjabjwTY21abaz2gGPUlGam+8Ujt/Q1XXQURE8VsZF1VVrOGuOpeme5Lsq0XeyGszSYYRESUiuj3Sjo8lnNWvLm0mvqkp2lLrcjSRjwbkMSN80IOgSzTKiA4w7p4t/0zhvw6jk9jEg+sXj2WctWUitysAAAAASUVORK5CYII="/>
+</g>
+<path d="M24.773 9.105C24.827 8.69 24.83 8.318 24.771 7.996L24.771 7.996C24.712 8.317 24.716 8.688 24.773 9.105M24.816 38.826C44.272 38.826 25.802 16.655 24.773 9.105L24.773 9.105C23.773 16.706 5.26 38.826 24.816 38.826" fill="url(#g1)"/>
+<path d="M24.771 7.996C23.65 14.143 45.345 38.826 24.816 38.826 4.193 38.826 25.908 14.225 24.771 7.996" fill="none" stroke="#000" stroke-width="2" stroke-linecap="square" stroke-miterlimit="14"/>
+<path d="M24.773 9.105C24.827 8.69 24.83 8.318 24.771 7.996L24.771 7.996C24.712 8.317 24.716 8.688 24.773 9.105M24.816 38.826C44.272 38.826 25.802 16.655 24.773 9.105L24.773 9.105C23.773 16.706 5.26 38.826 24.816 38.826" fill="url(#g2)"/>
+</svg>

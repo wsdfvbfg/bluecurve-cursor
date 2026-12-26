@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48">
+<defs>
+<linearGradient id="g1" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(9.65628 11.08998 -11.08998 9.65628 12.7698 10.9028)"><stop offset="0" stop-color="#f3403f"/><stop offset="0.2857" stop-color="#d82f2d"/><stop offset="0.5714" stop-color="#c0201d"/><stop offset="0.7143" stop-color="#b61a16"/><stop offset="0.8571" stop-color="#ad1410"/><stop offset="1" stop-color="#a6100c"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-12.61936 -15.86971 15.86971 -12.61936 31.1449 33.5193)"><stop offset="0" stop-color="#f33735"/><stop offset="0.2857" stop-color="#d82623"/><stop offset="0.5714" stop-color="#c01612"/><stop offset="0.7143" stop-color="#b60f0b"/><stop offset="0.8571" stop-color="#ad0905"/><stop offset="1" stop-color="#a60500"/></linearGradient>
+</defs>
+<path d="M16.551 41.501L6.129 31.079 6.129 16.34 16.551 5.916 31.289 5.916 41.713 16.34 41.713 31.079 31.289 41.501Z" fill="#c00"/>
+<path d="M16.551 41.501L6.129 31.079 6.129 16.34 16.551 5.916 31.289 5.916 41.713 16.34 41.713 31.079 31.289 41.501 16.551 41.501Z" fill="none" stroke="#000" stroke-width="2"/>
+<path d="M16.55 5.916L6.129 16.34 6.129 31.079 16.55 41.501 31.289 41.501 41.713 31.079 41.713 16.34 31.289 5.916Z" fill="url(#g1)"/>
+<path d="M17.617 7.979L7.193 18.404 7.193 32.143 16.55 41.501 31.289 41.501 41.713 31.079 41.713 17.338 32.356 7.979Z" fill="url(#g2)"/>
+<path d="M16.485 16.585L31.854 31.958" fill="none" stroke="#730a08" stroke-width="5.594" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M31.855 16.585L16.486 31.958" fill="none" stroke="#730a08" stroke-width="5.594" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M16.485 16.585L31.854 31.958" fill="none" stroke="#f2f2f2" stroke-width="3.729" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M31.855 16.585L16.486 31.958" fill="none" stroke="#f2f2f2" stroke-width="3.729" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M15.68 15.785L31.053 31.155" fill="none" stroke="#fff" stroke-width="1.119" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M31.053 15.785L15.68 31.155" fill="none" stroke="#fff" stroke-width="1.119" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

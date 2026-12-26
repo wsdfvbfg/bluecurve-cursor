@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16">
+<defs>
+<linearGradient id="g1" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-11.32629 -7.15346 7.15346 -11.32629 12.878 11.0808)"><stop offset="0" stop-color="#4c8bca"/><stop offset="1" stop-color="#b7e9ff"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(9.17095 7.82916 -7.82916 9.17095 4.8147 5.2573)"><stop offset="0" stop-color="#4c8bca"/><stop offset="1" stop-color="#b7e9ff"/></linearGradient>
+</defs>
+<image x="1.5" y="1.5" width="14.5" height="14.5" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADoAAAA6CAYAAADhu0ooAAADOUlEQVR4nO1a27KDIAyM1f//4+p5OWnDuhtoRe047gyjVC5ZNwQLDNaGobHc2VjUg4yAevZrpBW54vdWMrX8WUCSMs8Mzkip+zOwNNy/8p+QGuD3o1VWasWrJF9TaxAJy0T0JtxKEFNRdyLGMZIPayO9N2rkZig7eJ3JOBjJh2nCsd4eQJdkBOd/+5Csma2JopqR5Aj5I5VVSs72Vs5sTfal6kSMVCTHcI8KY/2eYGPSFVzM7Al9RrLuugNzXXTbkaSHcVc225couqqTeUId/12OUaaqp/G/PFMX6/UERlFXcbZSTXTraNOioi6mqOZka3eO9WI7WwnGe89HFZFkVFIqyuZDFZDQjVkE7gmmlGO0N8E4NiNWY1TNlejCqC7W7Qn8CJjJ82zqK1yXgZFkwWnPgMQC0WClW3uURbIFsg8GvLKPB/Ume4J92j3sPSaRHH3ZNUXx2pr2RNan9Cg1j6rGs45c6VpbLYiuOVg5LhVBZbeZ5YqyBmoke00vOA7jZ13mQdKjamMUG2BEes+f2M4CeXbPCBZ5dLVvjTkSX/VZc91PO0rf6gfAMaoWwJrb36po1unWMdqrLTPrS/SncRO9Gm6iV8NN9Gq4iV4NN9Gr4SZ6NfQkWttmP6stM/vu/2jWKS4wbzawob8mbFW0B5FD+lSKMtdRZwRwTYet8XwDZQM+Y7at6tdcl5FT5wV8MTmW7bGU4m2rvtVmVAFGlBVkW3esI9zg6TVGayQVQbm1zwplBOUb7IgaUebSK5tqYxRJzuEaV9CP3GSKu93RppRsTVFs2HeZHXEp8shtw2dIaB/1MiSq3EIRNTt+IzgjKt16gsYwkKC74gkQL2fWf2tCRdNIdA5X5sav+k40kmRvxAl6mTE8a9nV2gIWXSPJmGSgZK47WKmmG/8MZXzOjC+gdyCKNvlVDSXlwq/6ah6NDbJnvk34KweqkDBVNKqIarKzdbidvqeasV+/ohAxfsgpJ3NdM322Ds/zOPYm6vdqVpDzastHfSQbg88RSiq7smlw5bZoYLabnZHrvsUHWE0V5Kqi7atuZqQ6G3AUQUQrYVZ+YcZ9Qv5MSFKsnDK2ptbZJB1K5VX+D3F2yIr3WVucAAAAAElFTkSuQmCC"/>
+<path d="M3.5 12.5L12.5 12.5 12.5 3.5 3.5 3.5Z" fill="url(#g1)"/>
+<path d="M3.5 12.5L12.5 12.5 12.5 3.5 3.5 3.5Z" fill="none" stroke="#000" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4.62 12.066L12.235 12.066 12.235 4.618 4.62 4.618Z" fill="url(#g2)"/>
+</svg>

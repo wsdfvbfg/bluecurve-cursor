@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16">
+<image x="1" y="2" width="13" height="11" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADQAAAAsCAYAAAAq/ZsdAAAC2klEQVR4nO2aTUvrQBSGn1ytLW1RaVHBSkGFunMjFH+AP9udO6EgunBT3SgVbQ2ppPmOuYveDhOTtEkVbgx9VidN5sy8yZk5Z4YqQECB+PO/B/DTrATlnfWvPwTB75pSiqKErov/hWzbplwuZ3JyeXkp7IuLi9TtPj4+uL6+BmBzc5Nut5up3zgigjzPyyzo8fFxqc5t2xZtd3Z2lvLxleKHnIzneayvTx9RVRXbthc6fHl5YWtri2q1CsB4PMYwjNhnNU0Ttu/7wjZNM3QvC8X/QpqmUavVgOnbfn9/B8AwjNBbTKLf71OpVCiVSgBYloXrurHPmqYZsm9ubgBwXRfLsrIp+UdEkKqqtFotAJ6fn7m7u8vk8P7+fqmBmKYpVrzvUPyQ297eFnar1WJtbQ2Az8/PRCe3t7fCPj09RVEUkcGDIEisPgzDoN/vA1CtVul0OgvbLCIiqNFoCLvdbtNutxc6kQWdn5+n7nw4HApBtVrtRxJr8UNOxvd9EXLj8ThxtZIZjUbU63UqlQoAuq4nrlhyrpFD2rIsdF1f2FcccwXJcez7fipBruuGBjevned5sX0FQZCqrzgKF3IrQXknMocmk4kofVRVFZNT1/VUcT0YDNA0TWxBDMNILGonk4mwHccRWwnHcUL3shAR9Pr6yu7uLgAPDw+ZS59er7fUQHRdD20Ul6X4IVev14XdaDQ4OjoCpmGQVP4MBgNh7+/vUyqVRP5yXTexSncch9FoBMDGxgYHBwdA+hQRR0TQLNwAjo+POTk5AeZv8GRBZ2dnmTZ4V1dXwPRFzs4jVhs8icIJioTc29sbh4eHwHSVe3p6AubPIZler5dpDs2QV7kfnUNyUaiqauYjKnk+ZUHOQ9+h+CG3t7cn7E6nE7pOItcnp7OyB6DZbNJsNjM5nOWtNAyHQ2GXy+VMbZMofsjJrE5Oc8BKUN751YLiDiMVVv9TyDcrQTkn+AsY6KJVz0bJagAAAABJRU5ErkJggg=="/>
+<path d="M6 11.999L2 11.999 2 3 6 3Z" fill="#000" fill-opacity="0.2"/>
+<g opacity="0.4">
+<path d="M13 10L2 10 2 5 13 5Z" fill="#fff"/>
+</g>
+<path d="M2.014 5L3 5 3 6 2.014 6Z" fill="#c42e00"/>
+<path d="M5 6L4 6 4 5 5 5Z" fill="#c42e00"/>
+<path d="M7 6L6 6 6 5 7 5Z" fill="#c42e00"/>
+<path d="M9 6L8 6 8 5 9 5Z" fill="#c42e00"/>
+<path d="M11 6L10 6 10 5 11 5Z" fill="#c42e00"/>
+<path d="M13 6L12 6 12 5 13 5Z" fill="#c42e00"/>
+<path d="M13 8L12 8 12 7 13 7Z" fill="#c42e00"/>
+<path d="M9 10L8 10 8 9 9 9Z" fill="#c42e00"/>
+<path d="M11 10L10 10 10 9 11 9Z" fill="#c42e00"/>
+<path d="M13 10L12 10 12 9 13 9Z" fill="#c42e00"/>
+<path d="M7 10L6 10 6 9 7 9Z" fill="#c42e00"/>
+<path d="M5 10L4 10 4 9 5 9Z" fill="#c42e00"/>
+<path d="M3 10L2 10 2 9 3 9Z" fill="#c42e00"/>
+<path d="M3 8L2 8 2 7 3 7Z" fill="#c42e00"/>
+</svg>

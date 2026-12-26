@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48">
+<defs>
+<linearGradient id="g1" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-25.86285 -16.33447 16.33447 -25.86285 30.579 35.6809)"><stop offset="0" stop-color="#4c8bca"/><stop offset="1" stop-color="#b7e9ff"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(19.69075 16.80983 -16.80983 19.69075 12.6846 22.942)"><stop offset="0" stop-color="#4c8bca"/><stop offset="1" stop-color="#b7e9ff"/></linearGradient>
+<linearGradient id="g3" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-19.63181 -18.22954 18.22954 -19.63181 37.7376 28.2379)"><stop offset="0" stop-color="#939598"/><stop offset="1" stop-color="#dfe0e1"/></linearGradient>
+<linearGradient id="g4" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(14.96527 12.77572 -12.77572 14.96527 24.3438 16.2995)"><stop offset="0" stop-color="#939598"/><stop offset="1" stop-color="#dfe0e1"/></linearGradient>
+</defs>
+<path d="M8.422 37.744L30.459 37.744 30.459 19.547 8.422 19.547Z" fill="url(#g1)"/>
+<path d="M8.422 37.745L30.46 37.745 30.46 19.548 8.422 19.548Z" fill="none" stroke="#000" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M11.427 36.577L29.458 36.577 29.458 22.553 11.427 22.553Z" fill="url(#g2)"/>
+<g opacity="0.75">
+<path d="M18.439 20.549C18.439 14.461 23.373 9.53 29.458 9.53 35.542 9.53 40.476 14.461 40.476 20.549 40.476 26.638 35.542 31.568 29.458 31.568 23.373 31.568 18.439 26.638 18.439 20.549" fill="url(#g3)"/>
+<path d="M18.439 20.549C18.439 14.46 23.373 9.53 29.458 9.53 35.542 9.53 40.477 14.46 40.477 20.549 40.477 26.638 35.542 31.568 29.458 31.568 23.373 31.568 18.439 26.638 18.439 20.549Z" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M21.569 21.332C21.569 16.544 25.451 12.661 30.239 12.661 35.028 12.661 38.911 16.544 38.911 21.332 38.911 26.121 35.028 30.005 30.239 30.005 25.451 30.005 21.569 26.121 21.569 21.332" fill="url(#g4)"/>
+</g>
+</svg>

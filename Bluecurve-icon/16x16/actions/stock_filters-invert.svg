@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16">
+<defs>
+<linearGradient id="g1" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(18.96378 19.78831 -19.78831 18.96378 -5.7728 -6.1863)"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(18.5989 17.99893 -17.99893 18.5989 6.5706 6.8323)"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient>
+<linearGradient id="g3" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(14.44948 15.07773 -15.07773 14.44948 -3.6597 -3.9749)"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient>
+</defs>
+<path d="M13.5 3.203L3 3.203 3 13.702 3 14.002 13.8 14.002 13.8 3.203Z" fill="url(#g1)"/>
+<path d="M13.5 3.203L3 3.203 3 13.702 3 14.002 13.8 14.002 13.8 3.203 13.5 3.203Z" fill="none" stroke="#000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3 14.002L13.8 14.002 13.8 3.204 3 3.204Z" fill="url(#g2)"/>
+<path d="M3 3.203L3 13.702 5.426 11.277C4.788 10.568 4.4 9.63 4.4 8.602L4.4 8.602C4.4 6.395 6.191 4.603 8.4 4.603L8.4 4.603C9.429 4.603 10.366 4.991 11.075 5.629L11.075 5.629 13.5 3.203ZM5.426 11.277C6.158 12.09 7.219 12.602 8.4 12.602L8.4 12.602C10.61 12.602 12.4 10.81 12.4 8.602L12.4 8.602C12.4 7.422 11.888 6.361 11.075 5.629L11.075 5.629Z" fill="url(#g3)"/>
+</svg>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48">
+<defs>
+<radialGradient id="g1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(12.0205 0 0 12.0205 24.1212 25.3234)"><stop offset="0" stop-color="#f9e917"/><stop offset="0.4101" stop-color="#f9e917"/><stop offset="1" stop-color="#d68112"/></radialGradient>
+</defs>
+<path d="M20.818 22.02L12.101 25.323 20.818 28.627 24.122 37.344 27.424 28.627 36.142 25.323 27.424 22.02 24.122 13.303Z" fill="url(#g1)"/>
+<path d="M24.121 13.303L27.424 22.02 36.142 25.324 27.424 28.627 24.121 37.344 20.818 28.627 12.101 25.324 20.818 22.02 24.121 13.303Z" fill="none" stroke="#000" stroke-width="2" stroke-miterlimit="3.86"/>
+<path d="M20.818 22.02L12.101 25.323 20.818 28.627 24.122 37.344 27.424 28.627 36.142 25.323 27.424 22.02 24.122 13.303Z" fill="url(#g1)"/>
+</svg>

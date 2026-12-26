@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16">
+<defs>
+<linearGradient id="g1" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-6.33299 -6.33299 6.33299 -6.33299 11.3328 11.3325)"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#dcddde"/></linearGradient>
+</defs>
+<path d="M12 12L4 12 4 4 12 4Z" fill="#9c9c9c" stroke="#858585" stroke-width="2"/>
+<path d="M12 12L4 12 4 4 12 4Z" fill="#fff"/>
+<path d="M4.667 12L12 12 12 4.667 4.667 4.667Z" fill="url(#g1)"/>
+<image x="3.25" y="3.25" width="9.5" height="3.5" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACYAAAAOCAYAAABDwm71AAAA9UlEQVR4nNXUPVLDMBCG4fdb+Q4MRyDMcAVuQJeLcpfAGdJSUdj6KCQ7VmKHzoatJO+O9tHPWI8vx2OYA38osvjoGPJzll73xjSRrdjbsBbdfPLw9LaXA4Dz5/s0/h8nNoY9kId+KTONBEAqkxjnbQ3zai9nLtGe0SIsDz3991etV13a2ONYEJphVJpakGreI1YlH/X7TGgComzPs9VumTeb2Ad1H7Yj6j5sa5Rbyipsc1Rq+6/AtkddX+gvV7kdylf/ko4UJ4Zc+5ZsSEQElgvFwirtJCFVoqNCCsIygXAprM8hTfXZAkGirIfGJwOKdNGlOP0AaYmKuMr9iDMAAAAASUVORK5CYII="/>
+</svg>

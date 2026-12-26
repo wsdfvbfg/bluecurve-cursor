@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48">
+<defs>
+<linearGradient id="g1" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-29.41253 -29.41253 29.41253 -29.41253 39.1983 39.5695)"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#dcddde"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(28.04778 0 0 28.04778 10.243 30.6483)"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#16336e"/></linearGradient>
+</defs>
+<path d="M42.298 42.669L6.237 42.669 6.237 6.608 42.298 6.608Z" fill="#9c9c9c" stroke="#858585" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M42.298 42.669L6.237 42.669 6.237 6.608 42.298 6.608Z" fill="#fff"/>
+<path d="M8.24 42.669L42.298 42.669 42.298 8.611 8.24 8.611Z" fill="url(#g1)"/>
+<path d="M10.243 10.614L38.291 10.614 38.291 24.638 10.243 24.638Z" fill="#bfbfbf"/>
+<path d="M12.401 12.617L38.291 12.617 38.291 24.638 12.401 24.638Z" fill="#fff"/>
+<path d="M38.291 24.638L12.401 24.638 38.291 12.617Z" fill="#16336e"/>
+<path d="M10.243 32.652L38.291 32.652 38.291 28.645 10.243 28.645Z" fill="url(#g2)"/>
+<path d="M32.281 32.65L34.284 35.655 36.288 38.66 32.281 38.66 28.274 38.66 30.278 35.655Z" fill="#000"/>
+</svg>

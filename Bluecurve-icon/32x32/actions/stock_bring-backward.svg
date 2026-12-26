@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="32" height="32" viewBox="0 0 32 32">
+<defs>
+<linearGradient id="g1" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-17.21922 -10.87532 10.87532 -17.21922 25.9298 18.0335)"><stop offset="0" stop-color="#4c8bca"/><stop offset="1" stop-color="#b7e9ff"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(13.10989 11.1918 -11.1918 13.10989 14.0159 9.5521)"><stop offset="0" stop-color="#4c8bca"/><stop offset="1" stop-color="#b7e9ff"/></linearGradient>
+<linearGradient id="g3" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(10.6708 0 0 -10.6708 6.5093 19.2968)"><stop offset="0" stop-color="#ebb310"/><stop offset="0.1685" stop-color="#f9e917"/><stop offset="0.2809" stop-color="#f6f8b2"/><stop offset="0.3876" stop-color="#f9e917"/><stop offset="1" stop-color="#d68112"/></linearGradient>
+</defs>
+<path d="M11.177 19.408L25.85 19.408 25.85 7.292 11.177 7.292Z" fill="url(#g1)"/>
+<path d="M11.178 19.408L25.85 19.408 25.85 7.293 11.178 7.293Z" fill="none" stroke="#000" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M13.179 18.63L25.183 18.63 25.183 9.293 13.179 9.293Z" fill="url(#g2)"/>
+<g opacity="0.75">
+<path d="M17.18 14.628L6.509 14.628 6.509 23.965 17.18 23.965Z" fill="#000" stroke="#000" stroke-width="2"/>
+<path d="M17.18 14.628L6.509 14.628 6.509 23.965 17.18 23.965Z" fill="url(#g3)"/>
+<image x="6.5" y="14.5" width="10.75" height="9.5" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACsAAAAmCAYAAABdw2IeAAABI0lEQVR4nO2ZPU7EMBBGX+JxWLHXQ5yFW23NPdgOWhZBBRRIsf2ZIll+0lBNgTRPsmx/nrGe3Hq4vrq6sYsp25gY0kgaE8mWeUyJcUiYDQyDYTYCUKvovVGrkCqS6IIuIURf90L03pdc0NezJui071yiI6Sltve198edz08v98PhcPjY7/e7nDM/xzRNbLOcMwClFEopzPPMPM+01mitIelrvd1vz/6q32bHu+Pt8lT/hJD1ImS9CFkvQtaLkPUiZL0IWS9C1ouQ9SJkvQhZL0LWi5D1ImS9CFkvQtaLkPXCTqfTw+X+cpfNyJaxbJhl8jqbGWZGnjKWDBiorVDmSi0zpRbU9PtPoAs1IQmdc33XLLloOvfU9Q6h/rvuvH57f338BOuSCUH9dl/CAAAAAElFTkSuQmCC"/>
+</g>
+</svg>

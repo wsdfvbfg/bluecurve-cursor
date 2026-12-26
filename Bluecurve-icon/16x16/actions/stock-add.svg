@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16">
+<defs>
+<linearGradient id="g1" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(4.96426 6.61902 -6.61902 4.96426 5.0396 4.0543)"><stop offset="0" stop-color="#9acb9e"/><stop offset="0.1429" stop-color="#92c697"/><stop offset="0.2857" stop-color="#84bd8c"/><stop offset="0.4286" stop-color="#73b27d"/><stop offset="0.5714" stop-color="#5fa56c"/><stop offset="0.7143" stop-color="#499659"/><stop offset="0.8571" stop-color="#318644"/><stop offset="1" stop-color="#17752e"/></linearGradient>
+</defs>
+<path d="M4 7.189L7 7.189 7 4 8.811 4 8.811 7.189 12 7.189 12 8.815 8.811 8.815 8.811 12 7 12 7 8.815 4 8.815Z" fill="#fff"/>
+<path d="M4 7.189L7 7.189 7 4 8.811 4 8.811 7.189 12 7.189 12 8.815 8.811 8.815 8.811 12 7 12 7 8.815 4 8.815 4 7.189Z" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M7 4L7 7.189 4 7.189 4 8.815 7 8.815 7 12 8.811 12 8.811 8.815 12 8.815 12 7.189 8.811 7.189 8.811 4Z" fill="url(#g1)"/>
+</svg>

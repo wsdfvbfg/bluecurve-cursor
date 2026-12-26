@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="20" height="20" viewBox="0 0 20 20">
+<defs>
+<linearGradient id="g1" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(10.91401 10.53999 -10.53999 10.91401 6.0159 6.6194)"><stop offset="0" stop-color="#e5e5e5"/><stop offset="1" stop-color="#fff"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(10.91401 10.53999 -10.53999 10.91401 6.0159 6.6194)"><stop offset="0" stop-color="#e5e5e5"/><stop offset="0.2865" stop-color="#f2f2f2"/><stop offset="0.6461" stop-color="#fff"/><stop offset="1" stop-color="#fff"/></linearGradient>
+<linearGradient id="g3" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(10.91422 10.54019 -10.54019 10.91422 3.5158 5.786)"><stop offset="0" stop-color="#e5e5e5"/><stop offset="1" stop-color="#fff"/></linearGradient>
+<linearGradient id="g4" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(10.91422 10.54019 -10.54019 10.91422 3.5158 5.786)"><stop offset="0" stop-color="#e5e5e5"/><stop offset="0.2865" stop-color="#f2f2f2"/><stop offset="0.6461" stop-color="#fff"/><stop offset="1" stop-color="#fff"/></linearGradient>
+</defs>
+<path d="M3.558 9.165L6.854 18.224 18.674 13.923 15.376 4.864Z" fill="url(#g1)"/>
+<path d="M6.855 18.224L18.673 13.923 15.376 4.864 3.558 9.165 6.855 18.224Z" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3.558 9.165L6.854 18.224 18.674 13.923 15.376 4.864Z" fill="url(#g2)"/>
+<path d="M1.057 8.332L4.354 17.391 16.174 13.09 12.876 4.031Z" fill="url(#g3)"/>
+<path d="M4.355 17.391L16.173 13.09 12.876 4.03 1.058 8.331 4.355 17.391Z" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1.057 8.332L4.354 17.391 16.174 13.09 12.876 4.031Z" fill="url(#g4)"/>
+<path d="M5.995 4.584C5.995 3.895 6.556 3.334 7.245 3.334 7.934 3.334 8.495 3.895 8.495 4.584L8.495 10.417C8.495 11.106 7.934 11.667 7.245 11.667 6.556 11.667 5.995 11.106 5.995 10.417ZM4.328 10.417C4.328 12.025 5.637 13.334 7.245 13.334 8.853 13.334 10.162 12.025 10.162 10.417L10.162 4.584C10.162 2.976 8.853 1.667 7.245 1.667 5.637 1.667 4.328 2.976 4.328 4.584Z" fill="#000"/>
+<path d="M5.578 4.584C5.578 3.665 6.326 2.917 7.245 2.917 8.164 2.917 8.912 3.665 8.912 4.584L8.912 10.417C8.912 11.336 8.164 12.084 7.245 12.084 6.326 12.084 5.578 11.336 5.578 10.417ZM4.745 10.417C4.745 11.796 5.867 12.917 7.245 12.917 8.624 12.917 9.745 11.796 9.745 10.417L9.745 4.584C9.745 3.205 8.624 2.084 7.245 2.084 5.867 2.084 4.745 3.205 4.745 4.584Z" fill="#999"/>
+</svg>

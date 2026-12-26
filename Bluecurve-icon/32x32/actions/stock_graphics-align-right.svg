@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="32" height="32" viewBox="0 0 32 32">
+<defs>
+<linearGradient id="g1" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(5.3354 0 0 5.3354 23.7375 15.9497)"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(10.6708 0 0 -10.6708 11.7329 10.6143)"><stop offset="0" stop-color="#ebb310"/><stop offset="0.1685" stop-color="#f9e917"/><stop offset="0.2809" stop-color="#f6f8b2"/><stop offset="0.3876" stop-color="#f9e917"/><stop offset="1" stop-color="#d68112"/></linearGradient>
+<linearGradient id="g3" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(16.0062 0 0 -16.0062 6.3975 21.2851)"><stop offset="0" stop-color="#ebb310"/><stop offset="0.1685" stop-color="#f9e917"/><stop offset="0.2809" stop-color="#f6f8b2"/><stop offset="0.3876" stop-color="#f9e917"/><stop offset="1" stop-color="#d68112"/></linearGradient>
+</defs>
+<path d="M25.072 27.954L27.74 27.954 27.74 3.945 25.072 3.945Z" fill="url(#g1)"/>
+<path d="M22.404 7.947L11.733 7.947 11.733 13.282 22.404 13.282Z" fill="#000" stroke="#000" stroke-width="2"/>
+<path d="M11.733 13.282L22.404 13.282 22.404 7.947 11.733 7.947Z" fill="url(#g2)"/>
+<image x="11.5" y="7.75" width="11" height="5.75" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACwAAAAXCAYAAABwOa1vAAAA7klEQVR4nO2XMU4DMRBF3zg2u0UaKspUnIBLcCbOQc8FcoGcIDegRogOCSHR7LJrm8KO4qwSUU0Rab40+t9fHum1IzhW3D89IAFcAOdBKFkEXAc4kA7ElUyCnKqPJecJADIlt36pP9mZj50/7Cz+f79+CuvN7fP27asP0B3GQ39TvXZ9qF2AlGCcYGhmjs2khS/7f/IUITZ5jhAT7PYfL44rkwFry4C1ZcDaMmBtGbC2DFhbBqwtA9aWAWvr6oAFwXH3uEGolzHlWhZAeuAXxAP+6ORy5TIDE+R65uahOgsfz3Rc2MnNezj9P77//AE1WYfG8DeilgAAAABJRU5ErkJggg=="/>
+<path d="M22.404 18.617L6.398 18.617 6.398 23.952 22.404 23.952Z" fill="#000" stroke="#000" stroke-width="2"/>
+<path d="M6.397 23.953L22.404 23.953 22.404 18.617 6.397 18.617Z" fill="url(#g3)"/>
+<image x="6.25" y="18.5" width="16.25" height="5.5" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEEAAAAWCAYAAACffPEKAAABVklEQVR4nO2YMW4UQAxFn+25yQqoqRCCS1CEq3AcrrMSDTdIQo0UhCjX/1PMbJIlibjAjDT6nm+Pi1f+ePXm8O7D+4+fMpLKIiqpSCKDzCQriCwykkjIGFQFRDCyyEyIJCtRN9hI4iQhC3dPNUgiDMLYwPJtIU0Ng2QcgvXHEorZR2Absd5m9g0w97V6+o88ac2GHuZlbm5/fBuHw+u3V1efv4wxqCr+1ZfqMcYTv7s5nU73+riW9OR6AXvO6+6L/kv+//ad/ef2dTfH4/Frsg8bAhsCsCEAGwKwIQAbArAhABsCsCEAGwKwIQAbArAhABsCsCEAGwKwIQAbAgDjz+9fP2+ur79HFlXJqCRrkJkrQ5zvkbmC1zlXdc4X51xmITWnU9N9edWNbLoF4fu3ZWxjiZYwXsGqsaf2qnXutx7+LNVSe2WHa8f0+yJolXvtnL27u7vbv+1ffTiBs3nbAAAAAElFTkSuQmCC"/>
+</svg>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48">
+<defs>
+<mask id="m1" maskUnits="userSpaceOnUse" x="4" y="7" width="39" height="35"><path d="M5.981 8.04L5.981 18.04 6.352 18.04C6.125 18.669 5.981 19.336 5.981 20.04L5.981 20.04 5.981 32.04C5.981 35.339 8.68 40.04 11.98 40.04L11.98 40.04 33.981 40.04C37.281 40.04 41.981 35.339 41.981 32.04L41.981 32.04 41.981 20.04C41.981 16.74 37.281 14.04 33.981 14.04L33.981 14.04 19.98 14.04 19.98 8.04Z" fill="#fff"/></mask>
+<linearGradient id="g1" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-31.00025 -29.7502 29.7502 -31.00025 38.1219 40.6918)"><stop offset="0" stop-color="#f1f2f2"/><stop offset="1" stop-color="#d1d3d4"/></linearGradient>
+</defs>
+<path d="M29.98 10.04L19.98 10.04 19.98 14.04 29.98 14.04Z" fill="#000" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M5.981 20.04C5.981 16.74 8.68 14.04 11.981 14.04L35.981 14.04C39.281 14.04 41.981 16.74 41.981 20.04L41.981 34.04C41.981 37.34 39.281 40.04 35.981 40.04L11.981 40.04C8.68 40.04 5.981 37.34 5.981 34.04Z" fill="#000"/>
+<path d="M5.981 20.04C5.981 16.74 8.68 14.04 11.981 14.04L35.981 14.04C39.281 14.04 41.981 16.74 41.981 20.04L41.981 34.04C41.981 37.34 39.281 40.04 35.981 40.04L11.981 40.04C8.68 40.04 5.981 37.34 5.981 34.04L5.981 20.04Z" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M19.98 8.04L5.98 8.04 5.98 18.04 19.98 18.04Z" fill="#000" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M29.98 10.04L19.98 10.04 19.98 14.04 29.98 14.04Z" fill="#808080"/>
+<path d="M21.98 14.04L19.98 14.04 19.98 18.04 21.98 18.04Z" fill="#666"/>
+<g mask="url(#m1)"><path d="M33.981 14.04L19.981 14.04 19.981 8.04 5.981 8.04 5.981 18.04 6.352 18.04C6.126 18.669 5.981 19.336 5.981 20.04L5.981 32.04C5.981 35.34 8.68 40.04 11.981 40.04L33.981 40.04C37.281 40.04 41.981 35.34 41.981 32.04L41.981 20.04C41.981 16.74 37.281 14.04 33.981 14.04" fill="#fff"/></g>
+<path d="M7.981 10.04L7.981 20.04 8.351 20.04C8.125 20.669 7.981 21.336 7.981 22.04L7.981 22.04 7.981 36.04C7.981 36.74 8.102 37.414 8.325 38.04L8.325 38.04C9.339 39.227 10.608 40.04 11.98 40.04L11.98 40.04 33.981 40.04C37.281 40.04 41.981 35.339 41.981 32.04L41.981 32.04 41.981 20.04C41.981 18.667 41.167 17.398 39.98 16.384L39.98 16.384C39.354 16.161 38.68 16.04 37.98 16.04L37.98 16.04 19.98 16.04 19.98 14.04 19.98 10.04Z" fill="url(#g1)"/>
+<path d="M18.258 26.349L30.141 26.351" fill="none" stroke="#000" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M24.201 20.403L24.201 32.29" fill="none" stroke="#000" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M18.258 26.349L30.141 26.351" fill="none" stroke="#23a11f" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M24.201 20.403L24.201 32.29" fill="none" stroke="#23a11f" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M17.637 25.659L29.524 25.659" fill="none" stroke="#a8efb1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M23.578 20.403L23.578 32.29" fill="none" stroke="#a8efb1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48">
+<defs>
+<linearGradient id="g1" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(16.0273 0 0 -16.0273 10.0791 29.3188)"><stop offset="0" stop-color="#ebb310"/><stop offset="0.1685" stop-color="#f9e917"/><stop offset="0.2809" stop-color="#f6f8b2"/><stop offset="0.3876" stop-color="#f9e917"/><stop offset="1" stop-color="#d68112"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-25.86283 -16.33446 16.33446 -25.86283 39.2483 27.4214)"><stop offset="0" stop-color="#4c8bca"/><stop offset="1" stop-color="#b7e9ff"/></linearGradient>
+<linearGradient id="g3" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(19.69075 16.80983 -16.80983 19.69075 21.3539 14.6825)"><stop offset="0" stop-color="#4c8bca"/><stop offset="1" stop-color="#b7e9ff"/></linearGradient>
+</defs>
+<g opacity="0.75">
+<path d="M26.106 22.307L10.079 22.307 10.079 36.331 26.106 36.331Z" fill="#000" stroke="#000" stroke-width="2"/>
+<path d="M26.106 22.307L10.079 22.307 10.079 36.331 26.106 36.331Z" fill="url(#g1)"/>
+<image x="10" y="22.25" width="16.25" height="14.25" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEEAAAA5CAYAAABphkbpAAABk0lEQVR4nO3bPYoWQRAA0NddEysGCiJrJLJma6aRJ1mvY+aN1jN4BdFb+HWVwcwu38ouiHENNFPUXw8vn/H5+vrL1dX7TzOmGSHmFFuYM8QcYtvMGbajNmeImGZMEdvRP425Wb9PVi65lrXSymWt/VSVylKVVuYeS1lFlqxSmVLJlapS5j6T9lplyVzK+a5SVXuvJMuqPHbc9h29lfsdZ3d+u7n5ul28vri8fHf5cds2ESEi3MaPvR/LnU6nu7PWuhdn5vGxee88lPvXnv/Z93f96dMnL6d+NIJGQCOgEdAIaAQ0AhoBjYBGQCOgEdAIaAQ0AhoBjYBGQCOgEdAIaAQ0AhoBjYBGQCOgEdAIaAQ0AhoBjYBGQCOgEdAIaAQ0AhoBjYBGQCOgEdAIaAQ0AhoBjYBGQCOgEdAIYLy9fPPh+bMXr0zGCDEZE2NQYZsYjBkMYowjsZljEGPPjUmlVcXpJA1q/0eRpKhCrbt41fEVkzryD/Vx9BbmOup7/rz3dDdb+6xj53Q3s2qdzfHj18/vfwBXAlS3IkMdAwAAAABJRU5ErkJggg=="/>
+</g>
+<path d="M17.091 29.485L39.129 29.485 39.129 11.288 17.091 11.288Z" fill="url(#g2)"/>
+<path d="M17.091 29.485L39.129 29.485 39.129 11.288 17.091 11.288Z" fill="none" stroke="#000" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20.096 28.317L38.127 28.317 38.127 14.293 20.096 14.293Z" fill="url(#g3)"/>
+</svg>

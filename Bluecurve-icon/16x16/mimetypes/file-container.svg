@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16">
+<defs>
+<linearGradient id="g1" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(5.98658 12.27432 -12.27432 5.98658 5.6155 2.3469)"><stop offset="0" stop-color="#e5e5e5"/><stop offset="1" stop-color="#fff"/></linearGradient>
+<radialGradient id="g2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(2.9391 -0.00044 0 2.58451 10.0239 11.4154)"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#ccc"/></radialGradient>
+<linearGradient id="g3" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(5.98658 12.27432 -12.27432 5.98658 5.6155 2.3469)"><stop offset="0" stop-color="#e5e5e5"/><stop offset="0.2865" stop-color="#f2f2f2"/><stop offset="0.6461" stop-color="#fff"/><stop offset="1" stop-color="#fff"/></linearGradient>
+<radialGradient id="g4" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(2.9391 -0.00044 0 2.58451 10.0239 11.4154)"><stop offset="0" stop-color="#e5e5e5"/><stop offset="0.3315" stop-color="#e5e5e5"/><stop offset="1" stop-color="#999"/></radialGradient>
+<mask id="m1" maskUnits="userSpaceOnUse" x="9" y="10" width="5" height="5"><path d="M11.46 12.55C11.46 13.571 10.699 13.874 10.285 13.963L10.285 13.963 10.425 13.963C11.591 13.963 12.934 12.805 12.934 11.752L12.934 11.752 12.934 11.554C12.875 11.858 12.615 12.55 11.46 12.55" fill="#fff"/></mask>
+</defs>
+<path d="M4.275 3.001L4.275 13.963 10.425 13.963C11.591 13.963 12.934 12.805 12.934 11.752L12.934 11.752 12.939 2.999Z" fill="url(#g1)"/>
+<path d="M11.46 12.55C11.46 13.571 10.699 13.874 10.285 13.963L10.285 13.963 10.425 13.963C11.591 13.963 12.934 12.805 12.934 11.752L12.934 11.752 12.934 11.554C12.875 11.858 12.615 12.55 11.46 12.55" fill="url(#g2)"/>
+<path d="M10.424 13.963L4.275 13.963 4.275 3.001 12.939 3 12.933 11.752C12.934 12.805 11.591 13.963 10.424 13.963Z" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4.275 3.001L4.275 13.963 10.425 13.963C11.591 13.963 12.934 12.805 12.934 11.752L12.934 11.752 12.939 2.999Z" fill="url(#g3)"/>
+<g mask="url(#m1)"><rect x="9.285" y="10.554" width="4.649" height="4.409" fill="url(#g4)"/></g>
+</svg>

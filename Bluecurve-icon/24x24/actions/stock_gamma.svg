@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24" height="24" viewBox="0 0 24 24">
+<defs>
+<linearGradient id="g1" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-13.38537 -13.38537 13.38537 -13.38537 19.3398 18.8393)"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#dcddde"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-9.9 0 0 -9.9 17.9 18.5)"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient>
+<linearGradient id="g3" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0 10.0001 -10.0001 0 6.5 6)"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient>
+</defs>
+<path d="M21 20L4.001 20 4.001 4 21 4Z" fill="#9c9c9c" stroke="#858585" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M21 20L4.001 20 4.001 4 21 4Z" fill="#fff"/>
+<path d="M5.001 20L20.999 20 20.999 5.001 5.001 5.001Z" fill="url(#g1)"/>
+<path d="M8 6L18.999 6 18.999 16.505 8 16.505Z" fill="#808080"/>
+<path d="M9.077 7.111L18.999 7.111 18.999 16.505 9.077 16.505Z" fill="#ababab"/>
+<path d="M8 19L19 19 19 18 8 18Z" fill="url(#g2)"/>
+<path d="M6 17L7 17 7 6 6 6Z" fill="url(#g3)"/>
+<g opacity="0.25">
+<path d="M11.502 6.001L11.502 16.501" fill="none" stroke="#fff" stroke-width="1" stroke-miterlimit="1"/>
+<path d="M15.506 6.001L15.506 16.501" fill="none" stroke="#fff" stroke-width="1" stroke-miterlimit="1"/>
+<path d="M18.508 9.505L8.008 9.505" fill="none" stroke="#fff" stroke-width="1" stroke-miterlimit="1"/>
+<path d="M18.508 13.505L8.008 13.505" fill="none" stroke="#fff" stroke-width="1" stroke-miterlimit="1"/>
+</g>
+<path d="M8.209 16.506C9.015 16.143 12.652 14.479 14.917 12.126 17.564 9.375 18.584 6.39 18.584 6.39" fill="none" stroke="#000" stroke-width="0.75" stroke-miterlimit="1"/>
+</svg>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="20" height="20" viewBox="0 0 20 20">
+<defs>
+<radialGradient id="g1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(9.7192 0 0 9.19077 11.5899 14.6326)"><stop offset="0" stop-color="#b7e9ff"/><stop offset="0.0899" stop-color="#b7e9ff"/><stop offset="1" stop-color="#4c8bca"/></radialGradient>
+<radialGradient id="g2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(6.04582 0 0 6.05348 10.5139 15.2672)"><stop offset="0" stop-color="#b7e9ff"/><stop offset="0.0899" stop-color="#b7e9ff"/><stop offset="1" stop-color="#4c8bca"/></radialGradient>
+<radialGradient id="g3" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(7.26896 0 0 7.27817 10.0855 18.6905)"><stop offset="0" stop-color="#b7e9ff"/><stop offset="0.0899" stop-color="#b7e9ff"/><stop offset="1" stop-color="#4c8bca"/></radialGradient>
+</defs>
+<g opacity="0.3">
+<image x="3" y="9" width="16" height="11" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAALCAYAAAB24g05AAAA80lEQVR4nIXSu0pDQRAG4G+SE/REBbFQvDQpFESICKKP7zvYiI2F2iqKCiG3tcicEKLGgYHdHf7LzE6UUvwXERHNEQVKAmMVQQJbqLCGNiYYYFxKmf5JEBEtdLCJHeyhxjue8IJRtUK1xi56OMncwANu8PWDYEF1C/vo4wqnOMI0W7nNtqJaALeXVM8S3E+yLj6ypU66VC0or+MQF7hOgl4S1o1O5jwaB21s4xiXOMdBAgcYpv23dDHKuyqH1k4H3Sw+4zXfmyj4xJ3ZD4xRqlJKiYiJ2ffcJ7DOHmOJYJj1x3Q2W6R00ckJzwf0S0xTeb5I33JjSplqZDL1AAAAAElFTkSuQmCC"/>
+</g>
+<path d="M8.301 10.654L6.533 16.123 10.069 16.123 13.603 16.123 11.834 10.654 10.069 5.188Z" fill="url(#g1)"/>
+<path d="M10.069 5.188L11.835 10.654 13.602 16.123 10.069 16.123 6.533 16.123 8.301 10.654 10.069 5.188Z" fill="none" stroke="#000" stroke-width="2" stroke-linecap="square" stroke-miterlimit="14"/>
+<path d="M8.301 10.557L6.533 16.123 10.069 16.123 13.603 16.123 11.834 10.557 10.069 4.994Z" fill="url(#g2)"/>
+<path d="M9.155 10.555L8.242 16.121 10.068 16.121 11.892 16.121 10.979 10.555 10.068 4.992Z" fill="url(#g3)"/>
+</svg>

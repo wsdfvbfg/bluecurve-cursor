@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48">
+<defs>
+<linearGradient id="g1" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-25.86285 -16.33447 16.33447 -25.86285 34.258 31.4282)"><stop offset="0" stop-color="#4c8bca"/><stop offset="1" stop-color="#b7e9ff"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(19.69075 16.80983 -16.80983 19.69075 16.3637 18.6894)"><stop offset="0" stop-color="#4c8bca"/><stop offset="1" stop-color="#b7e9ff"/></linearGradient>
+<linearGradient id="g3" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(16.0274 0 0 -16.0274 25.1229 15.2949)"><stop offset="0" stop-color="#ebb310"/><stop offset="0.1685" stop-color="#f9e917"/><stop offset="0.2809" stop-color="#f6f8b2"/><stop offset="0.3876" stop-color="#f9e917"/><stop offset="1" stop-color="#d68112"/></linearGradient>
+<linearGradient id="g4" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(16.0273 0 0 -16.0273 5.0888 33.3256)"><stop offset="0" stop-color="#ebb310"/><stop offset="0.1685" stop-color="#f9e917"/><stop offset="0.2809" stop-color="#f6f8b2"/><stop offset="0.3876" stop-color="#f9e917"/><stop offset="1" stop-color="#d68112"/></linearGradient>
+</defs>
+<path d="M12.101 33.492L34.138 33.492 34.138 15.295 12.101 15.295Z" fill="url(#g1)"/>
+<path d="M12.101 33.492L34.139 33.492 34.139 15.295 12.101 15.295Z" fill="none" stroke="#000" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M15.106 32.324L33.137 32.324 33.137 18.3 15.106 18.3Z" fill="url(#g2)"/>
+<g opacity="0.75">
+<path d="M41.15 8.283L25.123 8.283 25.123 22.307 41.15 22.307Z" fill="#000" stroke="#000" stroke-width="2"/>
+<path d="M41.15 8.283L25.123 8.283 25.123 22.307 41.15 22.307Z" fill="url(#g3)"/>
+<image x="25" y="8.25" width="16.25" height="14.25" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEEAAAA5CAYAAABphkbpAAABj0lEQVR4nO3QMXIUMRAF0DcjObMJjMEkDjgQBi5CcSsuY+5BRuBw1WqCmV12t8hIe6qm1PPV0yq95fnT8/cvXz9/a71ra7O2VW9da3u9dq03bV21vuWtNb03a2vWtel7FjGMCBEhYooxzAgjpjlD5jRnmnPKmVKKGVudW77t7WummCmFTGb8zbfeLc85zcx99jZv2s7KGWf9+zkxpWnG9PLy80e/e3N7//j44WPfL3i9/qs+vtf7YwwRYYxxUUfE6YLn7/nFr/OIuITZ6+v8f+ZFhNu723erehSCQkAhoBBQCCgEFAIKAYWAQkAhoBBQCCgEFAIKAYWAQkAhoBBQCCgEFAIKAYWAQkAhoBBQCCgEFAIKAYWAQkAhoBBQCCgEFAIKAYWAQkAhoBBQCCgEFAIKAYWAQkAhoBBQCGC5f3h4enz/9klgYVluWOjrsn9v+VYvcoHFzXJzHLE35faZudXJQVoSUubY90/bp1+O60gyDxfZcdwpa8f8ct6pF4fcDug4XJ0hD6c+ye/X119/AKCpQqFopvTnAAAAAElFTkSuQmCC"/>
+</g>
+<g opacity="0.75">
+<path d="M21.116 26.314L5.089 26.314 5.089 40.338 21.116 40.338Z" fill="#000" stroke="#000" stroke-width="2"/>
+<path d="M21.116 26.314L5.089 26.314 5.089 40.338 21.116 40.338Z" fill="url(#g4)"/>
+<image x="5" y="26.25" width="16.25" height="14.25" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEEAAAA5CAYAAABphkbpAAABn0lEQVR4nO3bO24WMRAA4M/jvQKCKqIDhEQk0tEhcQRyGY7CTeiBlo4cIBzj9wzFbhIlPHKBWcny2DN+7Nd7XH68/HRx8fZDzCnmNGeYMc0IMUPENOcUM8wIc24ihrltYoRtTiP23GmlzJPMtE5p5bJyqbWsKpUlM6myspSSuSgqy6pUebRBrqWqVJG51FGXlapSVslVSJml6sgd51RRx7is/czjHpWpqnz99v3zdnZ29vrN+fn7bdvMuf/wTfywfyx3Op1u21rrXl+1X+xh+9f832qqylrrv+se2+9h/ufV1ZfQn0bQCGgENAIaAY2ARkAjoBHQCGgENAIaAY2ARkAjoBHQCGgENAIaAY2ARkAjoBHQCGgENAIaAY2ARkAjoBHQCGgENAIaAY2ARkAjoBHQCGgENAIaAY2ARkAjoBHQCGgENAIaAYyXr168e/rk2fMR0wxGYDDqZjwZwwhmTIQYxQgh2MocwZjUsk5JkZXS2OcKtb9rVFTtbyHV3klWJBw1edTdxet2vAj39+LPmps47s5exxrHW0v4dX394zfENlnyJLKDbgAAAABJRU5ErkJggg=="/>
+</g>
+</svg>

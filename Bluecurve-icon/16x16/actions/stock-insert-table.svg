@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16">
+<defs>
+<linearGradient id="g1" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(10.9435 10.28041 -10.28041 10.9435 3.242 3.1975)"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(4.20749 16.15545 -16.15545 4.20749 5.8608 -0.0305)"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#a9c3dc"/></linearGradient>
+<mask id="m1" maskUnits="userSpaceOnUse" x="0" y="2" width="15" height="11"><path d="M1.875 12L13.769 12 13.769 3 1.875 3Z" fill="#fff"/></mask>
+</defs>
+<path d="M1.875 12L13.769 12 13.769 3 1.875 3Z" fill="url(#g1)"/>
+<path d="M13.769 12L1.875 12 1.875 3 13.769 3Z" fill="none" stroke="#000" stroke-width="2"/>
+<g mask="url(#m1)"><rect x="0.875" y="2" width="13.894" height="11" fill="url(#g2)"/></g>
+<g mask="url(#m1)"><path d="M2.875 10.562L14.769 10.562" fill="#b7e9ff" stroke="#fff" stroke-width="0.75"/></g>
+<g mask="url(#m1)"><path d="M2.875 7.375L14.769 7.375" fill="#b7e9ff" stroke="#fff" stroke-width="0.75"/></g>
+<g mask="url(#m1)"><path d="M12.682 3.812L12.682 12.812" fill="#b7e9ff" stroke="#fff" stroke-width="0.75"/></g>
+<g mask="url(#m1)"><path d="M9.512 4L9.512 13" fill="#b7e9ff" stroke="#fff" stroke-width="0.75"/></g>
+<g mask="url(#m1)"><path d="M6.562 4L6.562 13" fill="#b7e9ff" stroke="#fff" stroke-width="0.75"/></g>
+<g mask="url(#m1)"><path d="M3.562 4L3.562 13" fill="#b7e9ff" stroke="#fff" stroke-width="0.75"/></g>
+<g mask="url(#m1)"><path d="M2.875 4.312L14.769 4.312" fill="#b7e9ff" stroke="#fff" stroke-width="0.75"/></g>
+<g mask="url(#m1)"><path d="M1.875 9.562L13.769 9.562" fill="#b7e9ff" stroke="#297bea" stroke-width="0.75"/></g>
+<g mask="url(#m1)"><path d="M1.875 6.375L13.769 6.375" fill="#b7e9ff" stroke="#297bea" stroke-width="0.75"/></g>
+<g mask="url(#m1)"><path d="M11.682 2.812L11.682 11.812" fill="#b7e9ff" stroke="#297bea" stroke-width="0.75"/></g>
+<g mask="url(#m1)"><path d="M8.512 3L8.512 12" fill="#b7e9ff" stroke="#297bea" stroke-width="0.75"/></g>
+<g mask="url(#m1)"><path d="M5.562 3L5.562 12" fill="#b7e9ff" stroke="#297bea" stroke-width="0.75"/></g>
+<g mask="url(#m1)"><path d="M2.562 3L2.562 12" fill="#b7e9ff" stroke="#b4daea" stroke-width="0.75"/></g>
+<g mask="url(#m1)"><path d="M1.875 3.312L13.769 3.312" fill="#b7e9ff" stroke="#b4daea" stroke-width="0.75"/></g>
+</svg>

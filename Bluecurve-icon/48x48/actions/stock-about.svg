@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48">
+<defs>
+<linearGradient id="g1" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(14.0973 -0.2538 0.2538 14.0973 27.1451 30.6991)"><stop offset="0" stop-color="#0342d3"/><stop offset="1" stop-color="#b7e9ff"/></linearGradient>
+<radialGradient id="g2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(6.90974 1.59112 -1.59112 6.90974 34.5537 31.2582)"><stop offset="0" stop-color="#b7e9ff"/><stop offset="0.4101" stop-color="#b7e9ff"/><stop offset="1" stop-color="#4c8bca"/></radialGradient>
+<linearGradient id="g3" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(11.94459 -7.49445 7.49445 11.94459 6.6185 34.3198)"><stop offset="0" stop-color="#0342d3"/><stop offset="1" stop-color="#b7e9ff"/></linearGradient>
+<radialGradient id="g4" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(6.73982 -2.20383 2.20383 6.73982 13.2536 30.974)"><stop offset="0" stop-color="#b7e9ff"/><stop offset="0.4101" stop-color="#b7e9ff"/><stop offset="1" stop-color="#4c8bca"/></radialGradient>
+<linearGradient id="g5" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(13.6584 -3.50696 3.50696 13.6584 16.3976 14.7811)"><stop offset="0" stop-color="#0342d3"/><stop offset="1" stop-color="#b7e9ff"/></linearGradient>
+<radialGradient id="g6" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(7.09075 -0.04964 0.04964 7.09075 23.7363 13.6114)"><stop offset="0" stop-color="#b7e9ff"/><stop offset="0.4101" stop-color="#b7e9ff"/><stop offset="1" stop-color="#4c8bca"/></radialGradient>
+</defs>
+<path d="M35.341 23.301L36.508 28.238 41.236 30.077 36.901 32.714 36.616 37.779 32.767 34.471 27.861 35.762 29.821 31.082 27.075 26.815 32.131 27.232Z" fill="#ffe900"/>
+<path d="M35.341 23.301L36.508 28.238 41.236 30.077 36.901 32.714 36.616 37.779 32.767 34.471 27.861 35.762 29.821 31.082 27.075 26.815 32.131 27.232 35.341 23.301Z" fill="none" stroke="#000" stroke-width="2"/>
+<path d="M32.131 27.232L27.075 26.815 29.82 31.082 27.861 35.762 32.767 34.471 36.615 37.778 36.901 32.714 41.236 30.077 36.507 28.238 35.341 23.301Z" fill="url(#g1)"/>
+<path d="M32.895 28.453L27.863 28.04 29.82 31.082 29.812 31.102 30.584 32.303 29.294 35.385 32.767 34.471 36.615 37.778 36.901 32.714 40.309 30.641 37.272 29.461 37.032 28.442 36.507 28.238 35.736 24.975Z" fill="url(#g2)"/>
+<path d="M9.82 23.753L13.367 27.379 18.367 26.513 16.016 31.008 18.386 35.494 13.382 34.648 9.848 38.286 9.108 33.266 4.554 31.029 9.1 28.776Z" fill="#ffe900"/>
+<path d="M9.82 23.753L13.367 27.379 18.367 26.513 16.016 31.008 18.386 35.494 13.382 34.648 9.848 38.286 9.108 33.266 4.554 31.029 9.1 28.776 9.82 23.753Z" fill="none" stroke="#000" stroke-width="2"/>
+<path d="M9.1 28.777L4.555 31.03 9.108 33.266 9.848 38.287 13.381 34.648 18.386 35.494 16.015 31.009 18.367 26.513 13.367 27.38 9.82 23.754Z" fill="url(#g3)"/>
+<path d="M10.385 29.427L5.861 31.672 9.108 33.266 9.111 33.287 10.394 33.917 10.88 37.223 13.381 34.648 18.386 35.494 16.015 31.009 17.864 27.475 14.654 28.031 13.922 27.284 13.367 27.38 11.023 24.983Z" fill="url(#g4)"/>
+<path d="M22.661 5.689L24.938 10.223 29.965 10.917 26.357 14.485 27.25 19.478 22.742 17.151 18.267 19.541 19.091 14.536 15.432 11.019 20.448 10.255Z" fill="#ffe900"/>
+<path d="M22.661 5.689L24.938 10.223 29.965 10.917 26.357 14.485 27.25 19.478 22.742 17.151 18.267 19.541 19.091 14.536 15.432 11.019 20.448 10.255 22.661 5.689Z" fill="none" stroke="#000" stroke-width="2"/>
+<path d="M20.448 10.255L15.432 11.019 19.09 14.536 18.267 19.542 22.741 17.151 27.25 19.479 26.356 14.485 29.964 10.918 24.938 10.223 22.661 5.689Z" fill="url(#g5)"/>
+<path d="M21.473 11.266L16.482 12.028 19.09 14.536 19.087 14.557 20.116 15.546 19.573 18.844 22.741 17.151 27.25 19.479 26.356 14.485 29.192 11.681 25.965 11.236 25.495 10.3 24.938 10.223 23.433 7.227Z" fill="url(#g6)"/>
+</svg>

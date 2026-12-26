@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="20" height="20" viewBox="0 0 20 20">
+<defs>
+<radialGradient id="g1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0 27.74223 -29.14407 0 -2.9465 20.5869)"><stop offset="0" stop-color="#fff"/><stop offset="0.0457" stop-color="#f7fbff"/><stop offset="0.0915" stop-color="#f1f8ff"/><stop offset="0.1372" stop-color="#ecf5ff"/><stop offset="0.183" stop-color="#e9f4ff"/><stop offset="0.2287" stop-color="#e6f3ff"/><stop offset="0.4173" stop-color="#e4f1fe"/><stop offset="0.5144" stop-color="#ddecfb"/><stop offset="0.6116" stop-color="#d1e4f6"/><stop offset="0.7087" stop-color="#bed6ed"/><stop offset="0.8058" stop-color="#a3c2e0"/><stop offset="0.9029" stop-color="#80a8cf"/><stop offset="1" stop-color="#5387ba"/></radialGradient>
+</defs>
+<path d="M17.519 12.048L17.519 7.481C17.519 4.588 15.072 2.242 11.475 2.242 9.647 2.242 7.999 2.848 6.815 3.825 6.624 3.796 6.425 3.775 6.228 3.775 4.096 3.775 2.761 5.355 2.505 7.432 3.096 6.892 3.485 6.648 4.358 6.648 4.589 6.648 4.817 6.674 5.036 6.718 4.99 6.968 4.966 7.222 4.966 7.481L4.966 12.048C4.966 14.941 7.879 17.287 11.475 17.287 15.072 17.287 17.519 14.941 17.519 12.048" fill="#ccc"/>
+<path d="M17.519 12.048L17.519 7.481C17.519 4.588 15.072 2.242 11.475 2.242 9.647 2.242 7.999 2.848 6.815 3.825 6.624 3.796 6.425 3.775 6.228 3.775 4.096 3.775 2.761 5.355 2.505 7.432 3.096 6.892 3.485 6.648 4.358 6.648 4.589 6.648 4.817 6.674 5.036 6.718 4.99 6.968 4.966 7.222 4.966 7.481L4.966 12.048C4.966 14.941 7.879 17.287 11.475 17.287 15.072 17.287 17.519 14.941 17.519 12.048Z" fill="none" stroke="#000" stroke-width="2.106"/>
+<path d="M6.814 3.825C6.624 3.797 6.426 3.775 6.228 3.775L6.228 3.775C4.096 3.775 2.76 5.355 2.505 7.432L2.505 7.432C3.096 6.893 3.485 6.649 4.359 6.649L4.359 6.649C4.588 6.649 4.817 6.675 5.035 6.718L5.035 6.718C4.99 6.968 4.967 7.223 4.967 7.481L4.967 7.481 4.967 12.049C4.967 14.941 7.878 17.288 11.474 17.288L11.474 17.288C15.071 17.288 17.518 14.941 17.518 12.049L17.518 12.049 17.518 7.481C17.518 4.588 15.071 2.242 11.474 2.242L11.474 2.242C9.646 2.242 7.998 2.848 6.814 3.825" fill="url(#g1)"/>
+<g opacity="0.75">
+<image x="1" y="0" width="18" height="18" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAASCAYAAABWzo5XAAABQklEQVR4nMWTsU4CQRCGv39vFWPuTJDCSrDWSnp8Bu3x7eyNNR0vYAU91CREuZAchFsL9riDA8LR+Fe3mfu/mZ2dkXOOA9KhgNeW0RYPyXKlS2uQFAItINwxZfAYGAGzEuhnvoiuLoLM3ALegKY3jf1vTR8fAR9AP4NZgGmcRMaoA7wXKmkAE2/qedArcAe8FKrtAzM7jRMBDUF7bVZW+hD4BAYehv9+8gnbQNfHBrYe1tw0Tibe1NvTh7jQo8HONTd9tAD1sBb/zhdDytp9Uud7MvYJNto0++b68uAcnJAAU8F8VP8OKk39OaCQfDDPAzmHgAfWU39LPh7VQKs0jVLnHoF74Jv1mowApyPbv6VkuYqM1AkCdY0k9u3aCRABjdS5Z6XEMvqScghAlYpCoBUYERgzlnJIJVBWWWCEDUzJ9AdWM3BdhZebNQAAAABJRU5ErkJggg=="/>
+</g>
+<path d="M13.086 6.683L13.086 8.811" fill="none" stroke="#000" stroke-opacity="0.4" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+<path d="M13.086 10.04L13.086 13.725" fill="none" stroke="#000" stroke-opacity="0.4" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+<path d="M8.282 6.592L8.282 11.884" fill="none" stroke="#000" stroke-opacity="0.4" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+<path d="M11.484 6.683L11.484 8.403" fill="none" stroke="#000" stroke-opacity="0.4" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+<path d="M11.484 9.413L11.484 11.132" fill="none" stroke="#000" stroke-opacity="0.4" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+<path d="M11.484 11.814L11.484 13.725" fill="none" stroke="#000" stroke-opacity="0.4" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+<path d="M9.882 6.683L9.882 9.493" fill="none" stroke="#000" stroke-opacity="0.4" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+<path d="M9.882 10.278L9.882 13.861" fill="none" stroke="#000" stroke-opacity="0.4" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+</svg>

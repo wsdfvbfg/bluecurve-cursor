@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24" height="24" viewBox="0 0 24 24">
+<g opacity="0.75">
+<path d="M20 14L4 14 4 11 20 11Z" fill="#7b96cc" stroke="#4c6699" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20 14L4 14 4 11 20 11Z" fill="#7b96cc"/>
+</g>
+<path d="M9.994 7.736L18.924 7.736" fill="none" stroke="#000" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+<path d="M9.994 12.736L18.924 12.736" fill="none" stroke="#000" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+<path d="M9.994 17.736L16.924 17.736" fill="none" stroke="#000" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+<g opacity="0.4">
+<path d="M9.994 8.736L18.924 8.736" fill="none" stroke="#000" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+<path d="M9.994 13.736L18.924 13.736" fill="none" stroke="#000" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+<path d="M9.994 18.736L16.924 18.736" fill="none" stroke="#000" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+</g>
+<path d="M7 7.489C7 8.311 6.333 8.977 5.512 8.977 4.689 8.977 4.023 8.311 4.023 7.489 4.023 6.667 4.689 6 5.512 6 6.333 6 7 6.667 7 7.489" fill="#3f3f3f"/>
+<path d="M7 12.489C7 13.311 6.333 13.977 5.512 13.977 4.689 13.977 4.023 13.311 4.023 12.489 4.023 11.667 4.689 11 5.512 11 6.333 11 7 11.667 7 12.489" fill="#3f3f3f"/>
+<path d="M7 17.489C7 18.311 6.333 18.977 5.512 18.977 4.689 18.977 4.023 18.311 4.023 17.489 4.023 16.667 4.689 16 5.512 16 6.333 16 7 16.667 7 17.489" fill="#3f3f3f"/>
+</svg>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24" height="24" viewBox="0 0 24 24">
+<defs>
+<radialGradient id="g1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0 33.25986 -36.33486 0 -4.5143 24.9557)"><stop offset="0" stop-color="#fff"/><stop offset="0.0457" stop-color="#f7fbff"/><stop offset="0.0915" stop-color="#f1f8ff"/><stop offset="0.1372" stop-color="#ecf5ff"/><stop offset="0.183" stop-color="#e9f4ff"/><stop offset="0.2287" stop-color="#e6f3ff"/><stop offset="0.4173" stop-color="#e4f1fe"/><stop offset="0.5144" stop-color="#ddecfb"/><stop offset="0.6116" stop-color="#d1e4f6"/><stop offset="0.7087" stop-color="#bed6ed"/><stop offset="0.8058" stop-color="#a3c2e0"/><stop offset="0.9029" stop-color="#80a8cf"/><stop offset="1" stop-color="#5387ba"/></radialGradient>
+</defs>
+<path d="M21 14.719L21 9.243C21 5.775 17.949 2.962 13.465 2.962 11.185 2.962 9.131 3.689 7.655 4.86 7.417 4.825 7.17 4.8 6.924 4.8 4.266 4.8 2.6 6.694 2.282 9.185 3.02 8.537 3.504 8.245 4.594 8.245 4.879 8.245 5.163 8.277 5.437 8.328 5.38 8.628 5.352 8.934 5.352 9.243L5.352 14.719C5.352 18.188 8.98 21 13.465 21 17.949 21 21 18.188 21 14.719" fill="#ccc"/>
+<path d="M21 14.719L21 9.243C21 5.775 17.949 2.962 13.465 2.962 11.185 2.962 9.131 3.689 7.655 4.86 7.417 4.825 7.17 4.8 6.924 4.8 4.266 4.8 2.6 6.694 2.282 9.185 3.02 8.537 3.504 8.245 4.594 8.245 4.879 8.245 5.163 8.277 5.437 8.328 5.38 8.628 5.352 8.934 5.352 9.243L5.352 14.719C5.352 18.188 8.98 21 13.465 21 17.949 21 21 18.188 21 14.719Z" fill="none" stroke="#000" stroke-width="2.106"/>
+<path d="M7.655 4.859C7.417 4.825 7.17 4.8 6.923 4.8L6.923 4.8C4.266 4.8 2.6 6.694 2.282 9.185L2.282 9.185C3.019 8.537 3.504 8.245 4.594 8.245L4.594 8.245C4.879 8.245 5.163 8.276 5.437 8.328L5.437 8.328C5.38 8.628 5.352 8.933 5.352 9.243L5.352 9.243 5.352 14.719C5.352 18.187 8.981 21 13.465 21L13.465 21C17.949 21 21 18.187 21 14.719L21 14.719 21 9.243C21 5.774 17.949 2.962 13.465 2.962L13.465 2.962C11.186 2.962 9.131 3.688 7.655 4.859" fill="url(#g1)"/>
+<g opacity="0.75">
+<image x="1" y="1" width="22" height="21" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABYAAAAVCAYAAABCIB6VAAABjElEQVR4nO2VMU/CQBTHf6+UQMIRBsIKzDjJ4OaHYNfZ0c/iZ9DdyS8guy7CTJkM2oG0BIyBc+g7qBRJRUZf0rzr5fq7/727+1esteQM2dH348d+TqABWppdxECgOTNBBvy5XInveUiizwFPgB7Q1IksMAbugYFOEH1T40rxHi2kXCyYUrHQ8j3PKLilwI62AUKgru0AGAK3wGMa7gNMpnPjedJOKXOQikJCBQTAM3CqYyrAuWbScH8ynQvQBq5BzgRpI5hUDfu6ZFfPEHhIlekS6GoeAy+A9UU3WxAEZqrMLTNdw1j7LfCqbTe2qeXqACMg8hu1sn2bLkbADfl33b1HqnKm0J4KGfgAjVo5DqOPAdnIc8jdGKPKDaSOW71ayn1T9sT6EnlHgO2Mf/B6n44BdhsWkxy9+M9gC1WSI1Zhc6ECwB4MXq1slcQnLkj8ZKjP4YqXG+gViSE9kTjcCK1zHqPfhgpQt9DF2hJIX4Q7tmxTfvFrSsMN0BLBCDIT2WP0hygXUVeUrKd8AdAmhr9TLBVjAAAAAElFTkSuQmCC"/>
+</g>
+<path d="M15.473 8.286L15.473 10.838" fill="none" stroke="#000" stroke-opacity="0.4" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+<path d="M15.473 12.312L15.473 16.73" fill="none" stroke="#000" stroke-opacity="0.4" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+<path d="M9.485 8.178L9.485 14.523" fill="none" stroke="#000" stroke-opacity="0.4" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+<path d="M13.477 8.286L13.477 10.349" fill="none" stroke="#000" stroke-opacity="0.4" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+<path d="M13.477 11.56L13.477 13.621" fill="none" stroke="#000" stroke-opacity="0.4" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+<path d="M13.477 14.438L13.477 16.729" fill="none" stroke="#000" stroke-opacity="0.4" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+<path d="M11.481 8.286L11.481 11.654" fill="none" stroke="#000" stroke-opacity="0.4" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+<path d="M11.481 12.597L11.481 16.893" fill="none" stroke="#000" stroke-opacity="0.4" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+</svg>

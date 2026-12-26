@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24" height="24" viewBox="0 0 24 24">
+<g opacity="0.5">
+<path d="M19 17L18 17 18 16 19 16Z" fill="#000"/>
+<path d="M7 5L6 5 6 4 7 4Z" fill="#000"/>
+<path d="M7 21L6 21 6 20 7 20Z" fill="#000"/>
+<path d="M7 7L6 7 6 6 7 6Z" fill="#000"/>
+<path d="M7 19L6 19 6 18 7 18Z" fill="#000"/>
+<path d="M17 5L16 5 16 4 17 4Z" fill="#000"/>
+<path d="M17 21L16 21 16 20 17 20Z" fill="#000"/>
+<path d="M17 7L16 7 16 6 17 6Z" fill="#000"/>
+<path d="M17 19L16 19 16 18 17 18Z" fill="#000"/>
+<path d="M3 17L2 17 2 16 3 16Z" fill="#000"/>
+<path d="M21 17L20 17 20 16 21 16Z" fill="#000"/>
+<path d="M5 17L4 17 4 16 5 16Z" fill="#000"/>
+<path d="M19 9L18 9 18 8 19 8Z" fill="#000"/>
+<path d="M3 9L2 9 2 8 3 8Z" fill="#000"/>
+<path d="M21 9L20 9 20 8 21 8Z" fill="#000"/>
+<path d="M5 9L4 9 4 8 5 8Z" fill="#000"/>
+</g>
+<path d="M16 16L7 16 7 9 16 9ZM6 17L17 17 17 8 6 8Z" fill="#000"/>
+</svg>

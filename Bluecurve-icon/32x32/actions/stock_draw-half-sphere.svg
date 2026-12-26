@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="32" height="32" viewBox="0 0 32 32">
+<defs>
+<radialGradient id="g1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(11.51116 0 0 11.51116 10.5243 18.9685)"><stop offset="0" stop-color="#b7e9ff"/><stop offset="0.0056" stop-color="#b7e9ff"/><stop offset="0.6067" stop-color="#4c8bca"/><stop offset="1" stop-color="#195fa8"/></radialGradient>
+<radialGradient id="g2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(11.51116 0 0 11.51116 10.5243 18.9685)"><stop offset="0" stop-color="#e2be89"/><stop offset="0.0056" stop-color="#e2be89"/><stop offset="0.6067" stop-color="#c96b00"/><stop offset="1" stop-color="#6b3200"/></radialGradient>
+<linearGradient id="g3" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(2.66831 10.67327 -10.67327 2.66831 14.411 10.3327)"><stop offset="0" stop-color="#e2be89"/><stop offset="0.0056" stop-color="#e2be89"/><stop offset="0.6067" stop-color="#c96b00"/><stop offset="1" stop-color="#6b3200"/></linearGradient>
+</defs>
+<g opacity="0.25">
+<image x="7" y="20" width="22" height="10" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABYAAAAKCAYAAACwoK7bAAAAwUlEQVR4nJ3TsU0DQRCF4W+Qw7sWcAFQAz1QAJ2RkZDRCxI5Rwfgi3kE7FqHhQ2+J00w2tX/VvNmK4muqiorlSUI1fuqGrHFsII7Y8LcDSpJh97grsHP1YQnvOA1yQyFazziHZ8r6gPPuG+s2jTHAZcYm9G5GnHleyQDXLSDGW/YIa3+oyyqM2bYJElVTXhol3uAfwW5D6z1nTElybGt2OLW6SB7YNPSKMmOxbo1eJ/vmhf/2OU62OvfTI7q8FMs9QW2sWU5/kMKawAAAABJRU5ErkJggg=="/>
+</g>
+<path d="M5.841 15.96C5.841 21.484 10.32 25.965 15.844 25.965L15.844 25.965C21.368 25.965 25.849 21.484 25.849 15.96L25.849 15.96Z" fill="url(#g1)"/>
+<path d="M15.844 25.964C21.368 25.964 25.848 21.484 25.848 15.96L5.84 15.96C5.84 21.484 10.32 25.964 15.844 25.964Z" fill="none" stroke="#000" stroke-width="2"/>
+<path d="M25.848 16.066C25.848 17.54 21.371 18.734 15.847 18.734 10.319 18.734 5.84 17.54 5.84 16.066 5.84 14.593 10.319 13.398 15.847 13.398 21.371 13.398 25.848 14.593 25.848 16.066Z" fill="none" stroke="#000" stroke-width="2"/>
+<path d="M5.841 15.96C5.841 21.484 10.32 25.965 15.844 25.965L15.844 25.965C21.368 25.965 25.849 21.484 25.849 15.96L25.849 15.96Z" fill="url(#g2)"/>
+<path d="M5.841 16.065C5.841 17.54 10.319 18.734 15.847 18.734L15.847 18.734C21.371 18.734 25.849 17.54 25.849 16.065L25.849 16.065C25.849 14.593 21.371 13.398 15.847 13.398L15.847 13.398C10.319 13.398 5.841 14.593 5.841 16.065" fill="url(#g3)"/>
+</svg>

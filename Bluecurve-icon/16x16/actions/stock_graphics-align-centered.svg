@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16">
+<defs>
+<linearGradient id="g1" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0 2.666 -2.666 0 7.5117 6.9946)"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(2.9414 0 0 -2.9414 3.0107 8.4683)"><stop offset="0" stop-color="#ebb310"/><stop offset="0.1685" stop-color="#f9e917"/><stop offset="0.2809" stop-color="#f6f8b2"/><stop offset="0.3876" stop-color="#f9e917"/><stop offset="1" stop-color="#d68112"/></linearGradient>
+<linearGradient id="g3" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(2.8574 0 0 -2.8574 9.0098 8.0029)"><stop offset="0" stop-color="#ebb310"/><stop offset="0.1685" stop-color="#f9e917"/><stop offset="0.2809" stop-color="#f6f8b2"/><stop offset="0.3876" stop-color="#f9e917"/><stop offset="1" stop-color="#d68112"/></linearGradient>
+</defs>
+<path d="M14.012 8.994L1.012 8.994 1.012 7.661 14.012 7.661Z" fill="url(#g1)"/>
+<path d="M5.952 6.002L3.011 6.002 3.011 10.935 5.952 10.935Z" fill="#000" stroke="#000" stroke-width="2"/>
+<path d="M3.011 10.934L5.952 10.934 5.952 6.001 3.011 6.001Z" fill="url(#g2)"/>
+<image x="3" y="6" width="3" height="5" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAwAAAAUCAYAAAC58NwRAAAAeUlEQVR4nO2LMQ6CMBhG39+wEGDRuOgBuC6XYXBydTMuLow1TJAATVtxKQMxJC5coC/58i3vSVUHU57JLgc4FqB7GCxMHsbfO5gc3BseiRIUIOwQABGU2hP/iUEMYrCRXJ/cXi3pKYcihc6A8eC+YD9g53V+Dmj9bhZh9Sru5v9IlQAAAABJRU5ErkJggg=="/>
+<path d="M11.867 4.003L9.01 4.003 9.01 12.003 11.867 12.003Z" fill="#000" stroke="#000" stroke-width="2"/>
+<path d="M9.009 12.003L11.866 12.003 11.866 4.003 9.009 4.003Z" fill="url(#g3)"/>
+<image x="9" y="4" width="3" height="8.25" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAwAAAAhCAYAAADtR0oPAAAAb0lEQVR4nO3LoQ7CQBCE4X+mmII8Rd+URwLkPVapanblFXEJBoVD3CaTFTOfaq37slzPpRTm+cL2WokMMpLMJDLJCCKT5+N+O9meJFsytpCNPSG7R/p8JJsfb4ABBhhggD8AsrGEQPS03hzf43bQ3mLeH7yIDg7yAAAAAElFTkSuQmCC"/>
+</svg>

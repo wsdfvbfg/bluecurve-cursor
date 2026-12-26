@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24" height="24" viewBox="0 0 24 24">
+<path d="M14.926 15.619L5.926 15.619 5.926 11.619 14.926 11.619Z" fill="#c9ffc9"/>
+<path d="M7.92 13.356L12.85 13.356" fill="none" stroke="#219630" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+<path d="M7.92 14.356L12.85 14.356" fill="none" stroke="#999" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+<path d="M7.92 17.356L19.85 17.356" fill="none" stroke="#000" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+<path d="M7.92 18.356L19.85 18.356" fill="none" stroke="#999" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+<path d="M7.92 10.355L19.85 10.355" fill="none" stroke="#999" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+<path d="M7.92 6.355L19.85 6.355" fill="none" stroke="#000" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+<path d="M7.92 9.355L19.85 9.355" fill="none" stroke="#000" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+<path d="M7.92 7.355L19.85 7.355" fill="none" stroke="#999" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+<path d="M4.002 14.403L4.002 15.531 7.002 13.532 4.002 11.531 4.002 12.686" fill="#000"/>
+<path d="M16.998 14.403L16.998 15.531 13.998 13.532 16.998 11.531 16.998 12.686" fill="#000"/>
+</svg>

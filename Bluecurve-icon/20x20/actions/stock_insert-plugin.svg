@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="20" height="20" viewBox="0 0 20 20">
+<defs>
+<linearGradient id="g1" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1.94518 -1.81917 1.81917 1.94518 15.5831 8.9836)"><stop offset="0" stop-color="#f90"/><stop offset="0.0056" stop-color="#f90"/><stop offset="0.3315" stop-color="#ff9"/><stop offset="1" stop-color="#fc6"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1.94518 -1.81917 1.81917 1.94518 15.5831 12.6637)"><stop offset="0" stop-color="#f90"/><stop offset="0.0056" stop-color="#f90"/><stop offset="0.3315" stop-color="#ff9"/><stop offset="1" stop-color="#fc6"/></linearGradient>
+<linearGradient id="g3" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-5.70329 -5.2163 5.2163 -5.70329 16.6794 12.4116)"><stop offset="0" stop-color="#555b91"/><stop offset="1" stop-color="#a4aad9"/></linearGradient>
+</defs>
+<path d="M15.9 5.007L14.06 5.007C11.83 5.007 9.95 6.496 9.353 8.534L4.304 8.534 4.304 11.295 9.353 11.295C9.95 13.331 11.83 14.821 14.06 14.821L15.9 14.821 15.9 12.674 17.519 12.674 17.519 10.834 15.9 10.834 15.9 8.994 17.519 8.994 17.519 7.154 15.9 7.154Z" fill="#c8cce8"/>
+<path d="M15.9 5.007L14.06 5.007C11.83 5.007 9.95 6.496 9.353 8.534L4.304 8.534 4.304 11.295 9.353 11.295C9.95 13.331 11.83 14.821 14.06 14.821L15.9 14.821 15.9 12.674 17.519 12.674 17.519 10.834 15.9 10.834 15.9 8.994 17.519 8.994 17.519 7.154 15.9 7.154 15.9 5.007Z" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M13.292 11.295L4.303 11.295 4.303 8.534 13.292 8.534Z" fill="#032c87"/>
+<path d="M15.592 8.994L17.518 8.994 17.518 7.154 15.592 7.154Z" fill="url(#g1)"/>
+<path d="M15.592 12.674L17.518 12.674 17.518 10.834 15.592 10.834Z" fill="url(#g2)"/>
+<path d="M14.06 5.007C11.35 5.007 9.153 7.204 9.153 9.914 9.153 12.624 11.35 14.821 14.06 14.821L15.9 14.821 15.9 5.007Z" fill="#c8cce8"/>
+<path d="M14.894 5.841C12.183 5.841 9.986 8.038 9.986 10.749L9.986 10.749C9.986 11.89 10.376 12.941 11.03 13.774L11.03 13.774C11.864 14.43 12.916 14.821 14.06 14.821L14.06 14.821 15.899 14.821 15.899 5.841Z" fill="url(#g3)"/>
+</svg>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="20" height="20" viewBox="0 0 20 20">
+<defs>
+<linearGradient id="g1" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-10.41221 -6.57615 6.57615 -10.41221 15.7471 10.8449)"><stop offset="0" stop-color="#4c8bca"/><stop offset="1" stop-color="#b7e9ff"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(7.93155 6.7711 -6.7711 7.93155 8.5192 5.7458)"><stop offset="0" stop-color="#4c8bca"/><stop offset="1" stop-color="#b7e9ff"/></linearGradient>
+<linearGradient id="g3" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(7.5067 0 0 -7.5067 3.7561 11.7661)"><stop offset="0" stop-color="#ebb310"/><stop offset="0.1685" stop-color="#f9e917"/><stop offset="0.2809" stop-color="#f6f8b2"/><stop offset="0.3876" stop-color="#f9e917"/><stop offset="1" stop-color="#d68112"/></linearGradient>
+</defs>
+<path d="M6.884 11.766L15.642 11.766 15.642 4.26 6.884 4.26Z" fill="url(#g1)"/>
+<path d="M6.884 11.766L15.642 11.766 15.642 4.259 6.884 4.259Z" fill="none" stroke="#000" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8.028 11.255L15.26 11.255 15.26 5.571 8.028 5.571Z" fill="url(#g2)"/>
+<g opacity="0.75">
+<path d="M11.263 8.638L3.756 8.638 3.756 14.894 11.263 14.894Z" fill="#000" stroke="#000" stroke-width="2"/>
+<path d="M11.263 8.638L3.756 8.638 3.756 14.894 11.263 14.894Z" fill="url(#g3)"/>
+<image x="3.75" y="8.5" width="7.75" height="6.5" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB8AAAAaCAYAAABPY4eKAAAA40lEQVR4nO3XPU4DQQzF8X92PJmVgrhaOApU3AOJgxBSp+FSmx0/myIfEh0dQhpLT/Jz86u92e+fnlsrZTMZZTJqLdhUmKxS6kSdjN6F1OlyUkEAqUAEGYHkZELEpWcGGeAKMnW5K1AGGUkGnL5Ob5vD4WPd7R5qa415nmmt3XPry7KwLAvn85l1XZGEu/86kui9/9ifX18eJ/5wBj7wgQ984AMf+MAHPvD/g9vx8/je5tmKFWrdYqVg1bBibGvFrLB2x7vj6riLSIi4PhAp5EIZhPL6QNz2IEJEJCFHEfegXL8BtgfDxG4PRh8AAAAASUVORK5CYII="/>
+</g>
+</svg>

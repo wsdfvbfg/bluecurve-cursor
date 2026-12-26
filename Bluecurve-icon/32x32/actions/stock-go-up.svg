@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="32" height="32" viewBox="0 0 32 32">
+<defs>
+<linearGradient id="g1" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(4.72043 11.80107 -11.80107 4.72043 9.4765 11.0055)"><stop offset="0" stop-color="#bbc8e3"/><stop offset="0.1429" stop-color="#b5c2de"/><stop offset="0.2857" stop-color="#aab8d5"/><stop offset="0.4286" stop-color="#9cacca"/><stop offset="0.5714" stop-color="#8d9dbe"/><stop offset="0.7143" stop-color="#7c8db0"/><stop offset="0.8571" stop-color="#697ca1"/><stop offset="1" stop-color="#556991"/></linearGradient>
+<mask id="m1" maskUnits="userSpaceOnUse" x="4" y="5" width="23" height="22"><path d="M5.168 25.202L25.141 25.202 15.153 6.666Z" fill="#fff"/></mask>
+</defs>
+<path d="M25.142 25.201L15.154 6.666 5.168 25.201 25.142 25.201Z" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M5.168 25.202L25.141 25.202 15.153 6.666Z" fill="url(#g1)"/>
+<g mask="url(#m1)"><image x="3" y="10" width="27" height="19" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABsAAAATCAYAAABhh3Y4AAACQElEQVR4nLWVwWoTURSGv//OvXVh7ivYWXURX6GTheiiLxAqNStRaawrsWipW9GFIKEFN6KgVRBEcWHeQXHZgl1VH0HjLp3rIjczSTqpqdQLd5g5zD3f+f9zmFEIgZOsjccf5ZzDJpb7Ny+d6LBOAlt/9MFba+adc2dtYn9LOthsX+ydOuzOw/deUsNa03LOnbOJ3TPGPJHR7saNCzMlsbO8dPvBO0lKJbVAS6CajGrWJuettT+An7PkMbO81D/s+xDyOoS6JC9hhnCTmGzr9Wd/KrDVzZc+z/MshNCSlCIEAvBIDWAVaGy/+fJX4LGw6/deeCAmVAPwQkggCQkvlAEtSenTt1/1T7Brd58XIKGGhI+AAQiIYG+MqVtr63NzZ45VVwm7uv5MIYQ0Vpwh/IAC8ULxPCCnklpJYrJXn75NBVbC+v1Dn4dQD1BH0bpSCYXCMu410r+d7n4l8Ajs8q3tciAgFdIYQCUiKhse9UAGtIB0p7t/pH9jsOW1rZGBoIHkx6wrLGRcWVmIB+pxH1FXwJbXtgSkQAuRCflp1pVEmOhlmQOySTsLWJ7nPoQQq4qKNGmVoqqqqYx3A3WV/TMAzXZnzG/FRk2xaiSu+DwsqhBRCbTNdkfAPHAFWJSoCYVJC0uXhsMxrlojBsdVAxaBX8D3ne7+7uiHuAfswdAblXtMRcXoj8QnVoh5BwWFEGi2O7WBfaolSYJzFudc3BZn3UjMTo1ba6uAPeBgZWmhV/zPmu2OJPEfYKwsLQSAP00CjlclsWl/AAAAAElFTkSuQmCC"/></g>
+</svg>

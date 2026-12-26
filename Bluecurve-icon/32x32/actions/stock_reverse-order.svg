@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="32" height="32" viewBox="0 0 32 32">
+<defs>
+<linearGradient id="g1" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-13.86194 -8.75493 8.75493 -13.86194 16.4312 26.4945)"><stop offset="0" stop-color="#4c8bca"/><stop offset="1" stop-color="#b7e9ff"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(9.86443 8.42118 -8.42118 9.86443 7.2417 20.0179)"><stop offset="0" stop-color="#4c8bca"/><stop offset="1" stop-color="#b7e9ff"/></linearGradient>
+<linearGradient id="g3" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-13.86199 -8.75496 8.75496 -13.86199 27.102 14.4899)"><stop offset="0" stop-color="#555b91"/><stop offset="1" stop-color="#a4aad9"/></linearGradient>
+<linearGradient id="g4" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(9.86444 8.42119 -8.42119 9.86444 17.9126 8.0132)"><stop offset="0" stop-color="#555b91"/><stop offset="1" stop-color="#a4aad9"/></linearGradient>
+</defs>
+<path d="M4.459 27.448L16.463 27.448 16.463 18.001 4.459 18.001Z" fill="url(#g1)"/>
+<path d="M4.459 27.448L16.464 27.448 16.464 18 4.459 18Z" fill="none" stroke="#000" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M6.46 26.67L15.797 26.67 15.797 20.001 6.46 20.001Z" fill="url(#g2)"/>
+<path d="M15.129 15.443L27.134 15.443 27.134 5.995 15.129 5.995Z" fill="url(#g3)"/>
+<path d="M15.13 15.443L27.135 15.443 27.135 5.995 15.13 5.995Z" fill="none" stroke="#000" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M17.13 14.666L26.467 14.666 26.467 7.996 17.13 7.996Z" fill="url(#g4)"/>
+<path d="M22.712 22.575L23.673 23.535 19.798 24.003 20.263 20.125 21.248 21.111" fill="#000"/>
+<path d="M25.134 18.667L21.31 22.49" fill="none" stroke="#000" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+<path d="M8.881 10.758L7.92 9.798 11.795 9.33 11.33 13.208 10.345 12.222" fill="#000"/>
+<path d="M6.46 14.666L10.284 10.843" fill="none" stroke="#000" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+</svg>

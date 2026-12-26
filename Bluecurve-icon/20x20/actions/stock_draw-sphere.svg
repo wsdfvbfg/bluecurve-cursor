@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="20" height="20" viewBox="0 0 20 20">
+<defs>
+<radialGradient id="g1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(8.1313 0 0 8.1313 6.9684 7.6641)"><stop offset="0" stop-color="#ffbca2"/><stop offset="0.0056" stop-color="#ffbca2"/><stop offset="0.6067" stop-color="#c40000"/><stop offset="1" stop-color="#740000"/></radialGradient>
+</defs>
+<g opacity="0.25">
+<image x="4" y="11" width="14" height="8" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAA4AAAAICAYAAADJEc7MAAAAhUlEQVR4nI3RvQ3CQAyG4cco5e2Q1NCzB5MwC5MwTajDDteb5pCOKAEsWZZsv/r8E5kJIiL8YdmAyEwRUTCh/OAqlsysQ1OacMUJe8qJGbeImIeWLDji3MA1nJ0XeIMVDxxaYezGrnh2PXVvxxGXFjXo3sFLZtbYuOo3xc+rrm39mtxoegHtmDsM6KGBgAAAAABJRU5ErkJggg=="/>
+</g>
+<path d="M4.283 9.951C4.283 13.118 6.85 15.688 10.019 15.688L10.019 15.688C13.187 15.688 15.755 13.118 15.755 9.951L15.755 9.951C15.755 6.783 13.187 4.214 10.019 4.214L10.019 4.214C6.85 4.214 4.283 6.783 4.283 9.951" fill="url(#g1)"/>
+<path d="M15.755 9.952C15.755 13.119 13.187 15.688 10.019 15.688 6.849 15.688 4.282 13.119 4.282 9.952 4.282 6.784 6.849 4.214 10.019 4.214 13.187 4.214 15.755 6.784 15.755 9.952Z" fill="none" stroke="#000" stroke-width="1"/>
+</svg>

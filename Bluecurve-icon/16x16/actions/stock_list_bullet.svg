@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16">
+<path d="M6.583 3.525L12.509 3.525" fill="none" stroke="#000" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+<path d="M6.583 7.5L12.509 7.5" fill="none" stroke="#000" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+<path d="M6.583 11.5L11.183 11.5" fill="none" stroke="#000" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+<path d="M6.583 3.73L12.509 3.73" fill="none" stroke="#999" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+<path d="M6.583 8.023L12.509 8.023" fill="none" stroke="#999" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+<path d="M6.583 4.048L12.509 4.048" fill="none" stroke="#999" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+<path d="M6.583 12.341L11.183 12.341" fill="none" stroke="#999" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+<path d="M4.597 4.013C4.597 4.558 4.155 5 3.609 5 3.063 5 2.62 4.558 2.62 4.013 2.62 3.467 3.063 3.025 3.609 3.025 4.155 3.025 4.597 3.467 4.597 4.013" fill="#3f3f3f"/>
+<path d="M4.597 8.013C4.597 8.558 4.155 9 3.609 9 3.063 9 2.62 8.558 2.62 8.013 2.62 7.467 3.063 7.025 3.609 7.025 4.155 7.025 4.597 7.467 4.597 8.013" fill="#3f3f3f"/>
+<path d="M4.597 12.013C4.597 12.558 4.155 13 3.609 13 3.063 13 2.62 12.558 2.62 12.013 2.62 11.467 3.063 11.025 3.609 11.025 4.155 11.025 4.597 11.467 4.597 12.013" fill="#3f3f3f"/>
+</svg>

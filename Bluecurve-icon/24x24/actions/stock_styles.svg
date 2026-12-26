@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24" height="24" viewBox="0 0 24 24">
+<defs>
+<mask id="m1" maskUnits="userSpaceOnUse" x="4" y="4" width="16" height="16"><path d="M5 19L19 19 19 5 5 5Z" fill="#fff"/></mask>
+<radialGradient id="g1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(4.47217 0 0 4.47217 12 9)"><stop offset="0" stop-color="#fff"/><stop offset="0.0594" stop-color="#fff"/><stop offset="0.0891" stop-color="#feffff"/><stop offset="0.1188" stop-color="#fbfeff"/><stop offset="0.1485" stop-color="#f2fbff"/><stop offset="0.1782" stop-color="#def5ff"/><stop offset="0.2079" stop-color="#b7e9ff"/><stop offset="0.427" stop-color="#3c97f6"/><stop offset="0.8652" stop-color="#032c87"/><stop offset="1" stop-color="#0342d3"/></radialGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(2.27516 4.81501 -4.81501 2.27516 5.8624 4.5925)"><stop offset="0" stop-color="#ff9"/><stop offset="1" stop-color="#d68100"/></linearGradient>
+<linearGradient id="g3" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0 4 -4 0 12 10)"><stop offset="0" stop-color="#555b91"/><stop offset="1" stop-color="#a4aad9"/></linearGradient>
+<radialGradient id="g4" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(6.40326 0 0 6.40326 15 8)"><stop offset="0" stop-color="#86e099"/><stop offset="0.1348" stop-color="#86e099"/><stop offset="0.882" stop-color="#005e00"/><stop offset="1" stop-color="#005e00"/></radialGradient>
+<linearGradient id="g5" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(4 -4 4 4 15 14)"><stop offset="0" stop-color="#a70000"/><stop offset="0.0056" stop-color="#a70000"/><stop offset="1" stop-color="#fff95e"/></linearGradient>
+<linearGradient id="g6" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-1 -4 4 -1 7.5295 14.1181)"><stop offset="0" stop-color="#d68100"/><stop offset="0.2857" stop-color="#af9c2d"/><stop offset="0.4286" stop-color="#9da942"/><stop offset="0.5714" stop-color="#8cb555"/><stop offset="0.7143" stop-color="#7cc067"/><stop offset="0.8571" stop-color="#6fc976"/><stop offset="1" stop-color="#65d081"/></linearGradient>
+<radialGradient id="g7" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(4.2426 0 0 4.2426 13 18)"><stop offset="0" stop-color="#ec9573"/><stop offset="1" stop-color="#a6100c"/></radialGradient>
+<linearGradient id="g8" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-2.99965 -7.99908 7.99908 -2.99965 19.6709 24.1225)"><stop offset="0" stop-color="#ffdea0"/><stop offset="0.3202" stop-color="#e2be89"/><stop offset="0.4173" stop-color="#e1bd88"/><stop offset="0.5144" stop-color="#ddb983"/><stop offset="0.6116" stop-color="#d4b07a"/><stop offset="0.7087" stop-color="#c5a169"/><stop offset="0.8058" stop-color="#b08c52"/><stop offset="0.9029" stop-color="#947032"/><stop offset="1" stop-color="#6f4b0a"/></linearGradient>
+<linearGradient id="g9" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1.22966 4.7215 -4.7215 1.22966 6.3852 14.6393)"><stop offset="0" stop-color="#ffe900"/><stop offset="1" stop-color="#c40000"/></linearGradient>
+</defs>
+<path d="M19 19L5 19 5 5 19 5Z" fill="#fff" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g mask="url(#m1)"><path d="M14 9L10 9 10 5 14 5Z" fill="none" stroke="#000" stroke-width="2" stroke-miterlimit="3.86"/></g>
+<path d="M10 9L14 9 14 5 10 5Z" fill="url(#g1)"/>
+<g mask="url(#m1)"><path d="M9 9L5 9 5 5 9 5Z" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<path d="M5 9L9 9 9 5 5 5Z" fill="url(#g2)"/>
+<g mask="url(#m1)"><path d="M14 14L10 14 10 10 14 10Z" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<path d="M10 14L14 14 14 10 10 10Z" fill="url(#g3)"/>
+<g mask="url(#m1)"><path d="M19 9L15 9 15 5 19 5Z" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<path d="M15 9L19 9 19 5 15 5Z" fill="url(#g4)"/>
+<g mask="url(#m1)"><path d="M19 14L15 14 15 10 19 10Z" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<path d="M15 14L19 14 19 10 15 10Z" fill="url(#g5)"/>
+<g mask="url(#m1)"><path d="M9 14L5 14 5 10 9 10Z" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<path d="M5 14L9 14 9 10 5 10Z" fill="url(#g6)"/>
+<g mask="url(#m1)"><path d="M14 19L10 19 10 15 14 15Z" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<path d="M10 19L14 19 14 14.999 10 14.999Z" fill="url(#g7)"/>
+<g mask="url(#m1)"><path d="M19 19L15 19 15 15 19 15Z" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<path d="M15 19L19 19 19 14.999 15 14.999Z" fill="url(#g8)"/>
+<g mask="url(#m1)"><path d="M9 19L5 19 5 15 9 15Z" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<path d="M5 19L9 19 9 14.999 5 14.999Z" fill="url(#g9)"/>
+<g mask="url(#m1)"><g opacity="0.4">
+<path d="M19 19L5 19 5 5 19 5Z" fill="#fff"/>
+</g></g>
+<g mask="url(#m1)"><g opacity="0.5">
+<path d="M6 6L19 6 19 5 5 5 5 19 6 19Z" fill="#fff"/>
+</g></g>
+<g mask="url(#m1)"><g opacity="0.25">
+<path d="M18 18L4 18 4 4 18 4Z" fill="#fff"/>
+</g></g>
+<g opacity="0.5">
+<path d="M9 9L5 9 5 5 9 5Z" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M9 9L5 9 5 5 9 5Z" fill="url(#g2)"/>
+</g>
+</svg>

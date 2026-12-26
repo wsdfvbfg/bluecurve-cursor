@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16">
+<defs>
+<linearGradient id="g1" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(2.9414 0 0 -2.9414 3.0225 7.4673)"><stop offset="0" stop-color="#ebb310"/><stop offset="0.1685" stop-color="#f9e917"/><stop offset="0.2809" stop-color="#f6f8b2"/><stop offset="0.3876" stop-color="#f9e917"/><stop offset="1" stop-color="#d68112"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(2.8574 0 0 -2.8574 9.0215 9.0039)"><stop offset="0" stop-color="#ebb310"/><stop offset="0.1685" stop-color="#f9e917"/><stop offset="0.2809" stop-color="#f6f8b2"/><stop offset="0.3876" stop-color="#f9e917"/><stop offset="1" stop-color="#d68112"/></linearGradient>
+<linearGradient id="g3" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0 2.666 -2.666 0 7.5234 0.9907)"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient>
+</defs>
+<path d="M5.964 5.001L3.023 5.001 3.023 9.934 5.964 9.934Z" fill="#000" stroke="#000" stroke-width="2"/>
+<path d="M3.023 9.934L5.964 9.934 5.964 5.001 3.023 5.001Z" fill="url(#g1)"/>
+<image x="3" y="5" width="3" height="5" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAwAAAAUCAYAAAC58NwRAAAAdklEQVR4nO3TMQ7BcABG8V8bmwipSAwmZ3BB93EHiSuIySYVlZCmLf+qpQYSK3tf8rbvjV+0XLWnxdx0ljAZkl7JbxQ1ZaD4WNVsD/ZxTOR3oviPMeiCLuiCL731zuaYS8YDRn0u5fuOoeHeUD2on4SmlWXn9AVPOipQ/w78XgAAAABJRU5ErkJggg=="/>
+<path d="M11.879 5.004L9.022 5.004 9.022 13.004 11.879 13.004Z" fill="#000" stroke="#000" stroke-width="2"/>
+<path d="M9.021 13.004L11.878 13.004 11.878 5.004 9.021 5.004Z" fill="url(#g2)"/>
+<image x="9" y="5" width="3" height="8.25" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAwAAAAhCAYAAADtR0oPAAAAdElEQVR4nO3LIRLCUBCD4X+TusoKDvDOyl3q6KVQ1O7WQIuAQeBwiBeTyUy+mOf52lo7TdPEOI6s643MoraNyiSrqEyqimW5nAdbgyTbxjbSqy0h6dOSUNjix3TQQQcddPAHICz8CGKIAALYuR9fr/fWwf4EM8Ih/bmhEEwAAAAASUVORK5CYII="/>
+<path d="M1.023 2.99L14.024 2.99 14.024 1.657 1.023 1.657Z" fill="url(#g3)"/>
+</svg>

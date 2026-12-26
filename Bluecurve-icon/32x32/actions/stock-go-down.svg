@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="32" height="32" viewBox="0 0 32 32">
+<defs>
+<linearGradient id="g1" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(4.72026 11.80065 -11.80065 4.72026 15.8239 5.1378)"><stop offset="0" stop-color="#bbc8e3"/><stop offset="0.1429" stop-color="#b5c2de"/><stop offset="0.2857" stop-color="#aab8d5"/><stop offset="0.4286" stop-color="#9cacca"/><stop offset="0.5714" stop-color="#8d9dbe"/><stop offset="0.7143" stop-color="#7c8db0"/><stop offset="0.8571" stop-color="#697ca1"/><stop offset="1" stop-color="#556991"/></linearGradient>
+<mask id="m1" maskUnits="userSpaceOnUse" x="5" y="5" width="23" height="22"><path d="M6.501 6.798L16.488 25.334 26.476 6.798Z" fill="#fff"/></mask>
+</defs>
+<path d="M26.476 6.799L16.488 25.334 6.501 6.799 26.476 6.799Z" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M6.501 6.798L16.488 25.334 26.476 6.798Z" fill="url(#g1)"/>
+<g mask="url(#m1)"><image x="4" y="2" width="27" height="19" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABsAAAATCAYAAABhh3Y4AAACSElEQVR4nKWUvW4TQRSFv7ueSZXwClAZKTwAoklDg5Fo0zgKBQUhhaEKElSAKEDiRykc0WKnSQMSRXo7j4CMlGrzADSMKYiSHIqd/XHs2DHM6nq0M7P67jl3rk0SAKub22ZmOOfw3uGdz2bvcX58bWSO6845zIzzo9moC8BF0CJwDVgcO/l/Q8Bwd//wqNmoD93q5rZF0GPgBjCe2r+PAPSA7u7+4W9X2VgEliVdkUT2kP0q5jiWd7ZXnJWqNgr4DhwCP5uNupK9dkvAEdAFDkBDhCGVgUzIJJlEOZNFdh6LruQxBH7EGAIkAHvtVi53R6InFHJVUpZxpkxl5GvxguXqKvb1gQ6Q5hckyXf32q1gZn0z60ikkiKjtCgHl+uK7yNWF4kDvWajHnJGAQNwrhaSxAZmDBDhfPaxQKPgwoGYkpRGRf0qaAzW/fhIZpYCHaG+IFStzBVVwYxYTAAGMUZAYzCAzoeNSv3UkyLwQiuL9yBprE5TYQCf3z8MSZL0zayDlBY3ZYKiaGUQmlinmTAA51xIkmSA2UAoTFSUgQMqQWt3r08ETYV9er1e1A/RB4Xy9hVgCaWSOmenZ/3795YvBE2FAey8WhvpP5QXvbA06EyDk5PTwZ/j46mgmTCA9stmWT9IRew/KUhZ40pKW82bk/7Q5oNB2X8Q+w/9otK4T9ZvzVQFYNLMhADYevNlycxWarXamveehQXf9d73th6sXAo0Fwzg6duvS7Va7WqEHT3fuH1p0NwwgGfvvpn3nhetO/N9CPwFSpOuuPFj3R4AAAAASUVORK5CYII="/></g>
+</svg>

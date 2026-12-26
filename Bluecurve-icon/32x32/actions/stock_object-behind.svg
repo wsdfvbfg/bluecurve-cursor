@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="32" height="32" viewBox="0 0 32 32">
+<defs>
+<linearGradient id="g1" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-17.2191 -10.87524 10.87524 -17.2191 20.4826 23.4062)"><stop offset="0" stop-color="#4c8bca"/><stop offset="1" stop-color="#b7e9ff"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(13.10995 11.19185 -11.19185 13.10995 8.5687 14.9247)"><stop offset="0" stop-color="#4c8bca"/><stop offset="1" stop-color="#b7e9ff"/></linearGradient>
+<linearGradient id="g3" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-13.07065 -12.13703 12.13703 -13.07065 25.2488 18.4507)"><stop offset="0" stop-color="#939598"/><stop offset="1" stop-color="#dfe0e1"/></linearGradient>
+<linearGradient id="g4" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(9.96368 8.50591 -8.50591 9.96368 16.3313 10.5023)"><stop offset="0" stop-color="#939598"/><stop offset="1" stop-color="#dfe0e1"/></linearGradient>
+</defs>
+<path d="M5.73 24.78L20.403 24.78 20.403 12.665 5.73 12.665Z" fill="url(#g1)"/>
+<path d="M5.731 24.78L20.403 24.78 20.403 12.665 5.731 12.665Z" fill="none" stroke="#000" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M7.731 24.002L19.736 24.002 19.736 14.665 7.731 14.665Z" fill="url(#g2)"/>
+<g opacity="0.75">
+<path d="M12.4 13.332C12.4 9.278 15.685 5.995 19.736 5.995 23.787 5.995 27.072 9.278 27.072 13.332 27.072 17.385 23.787 20.668 19.736 20.668 15.685 20.668 12.4 17.385 12.4 13.332" fill="url(#g3)"/>
+<path d="M12.4 13.332C12.4 9.278 15.685 5.996 19.736 5.996 23.787 5.996 27.072 9.278 27.072 13.332 27.072 17.386 23.787 20.668 19.736 20.668 15.685 20.668 12.4 17.386 12.4 13.332Z" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M14.484 13.853C14.484 10.665 17.068 8.08 20.256 8.08 23.444 8.08 26.03 10.665 26.03 13.853 26.03 17.042 23.444 19.627 20.256 19.627 17.068 19.627 14.484 17.042 14.484 13.853" fill="url(#g4)"/>
+</g>
+</svg>

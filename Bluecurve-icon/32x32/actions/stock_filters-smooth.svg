@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="32" height="32" viewBox="0 0 32 32">
+<defs>
+<radialGradient id="g1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(11.03306 0 0 11.03306 17.7735 20.1723)"><stop offset="0" stop-color="#b7e9ff"/><stop offset="0.0899" stop-color="#b7e9ff"/><stop offset="1" stop-color="#4c8bca"/></radialGradient>
+<radialGradient id="g2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(6.66783 0 0 6.66783 18.4525 20.0388)"><stop offset="0" stop-color="#b7e9ff"/><stop offset="0.0899" stop-color="#b7e9ff"/><stop offset="1" stop-color="#4c8bca"/></radialGradient>
+</defs>
+<g opacity="0.3">
+<image x="10" y="16" width="20" height="14" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAOCAYAAAAvxDzwAAABS0lEQVR4nI3UzWoUURCG4adij0mMghgj/iUiIaKIC0XwArxyL8GVoCiiG0V0lYjOTLpcWEdOZhInBYdquk+/9X11fiIznSciItpj5YRcAMQqYIHWMGC9MszxC/PMHFcCO9AEW7iGm7hS6n7gM75j2pQO5wBtYw8HeIgbmOEdXjWVOF4CRkQDXV4APam8Wwp/l+Jv+IKfETFmZg4d7AI2S8F9POhAe1Vgq0TMMK3v78v2DMdDp2wTd/EML/AI9zrQpFoRNa5XsX18xGFEjEP1bIIdPMVLPMftst6DWqzhEm6Vm+2yPm2WL5bVx2Vjt2ANlDVaJMaFd1he5axeHPm7crH4QzfvEJ/woXo47YFTfMVrbNTEjTNgDXiEt3hTwHlmZmRmvyg7uIOrVex/CmcFOrG5/52Ubg+uVz4L1mJ0yvE7cfROuQBWxdIF8Qf7eXiUf2g6/gAAAABJRU5ErkJggg=="/>
+</g>
+<path d="M16.449 5.586C16.485 5.31 16.487 5.062 16.447 4.847L16.447 4.847C16.408 5.061 16.411 5.309 16.449 5.586M16.477 25.373C29.431 25.373 17.133 10.613 16.449 5.586L16.449 5.586C15.783 10.647 3.457 25.373 16.477 25.373" fill="url(#g1)"/>
+<path d="M16.447 4.847C15.701 8.94 30.145 25.373 16.477 25.373 2.746 25.373 17.204 8.995 16.447 4.847" fill="none" stroke="#000" stroke-width="2" stroke-linecap="square" stroke-miterlimit="14"/>
+<path d="M16.449 5.586C16.485 5.31 16.487 5.062 16.447 4.847L16.447 4.847C16.408 5.061 16.411 5.309 16.449 5.586M16.477 25.373C29.431 25.373 17.133 10.613 16.449 5.586L16.449 5.586C15.783 10.647 3.457 25.373 16.477 25.373" fill="url(#g2)"/>
+</svg>

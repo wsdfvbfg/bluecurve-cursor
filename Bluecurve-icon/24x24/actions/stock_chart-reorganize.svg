@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24" height="24" viewBox="0 0 24 24">
+<defs>
+<linearGradient id="g1" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.999 0 0 0.999 11.001 15.5)"><stop offset="0" stop-color="#4c8bca"/><stop offset="1" stop-color="#b7e9ff"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.999 0 0 0.999 9.002 14.5)"><stop offset="0" stop-color="#1c8019"/><stop offset="0.3258" stop-color="#23a11f"/><stop offset="1" stop-color="#a8efb1"/></linearGradient>
+<linearGradient id="g3" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.99911 0 0 0.99911 7.0029 15)"><stop offset="0" stop-color="#f3403f"/><stop offset="0.2857" stop-color="#d82f2d"/><stop offset="0.5714" stop-color="#c0201d"/><stop offset="0.7143" stop-color="#b61a16"/><stop offset="0.8571" stop-color="#ad1410"/><stop offset="1" stop-color="#a6100c"/></linearGradient>
+</defs>
+<path d="M22 22L3.02 22 3.02 3 22 3Z" fill="#fff"/>
+<path d="M18 22L17 22 17 21 18 21Z" fill="#c42e00"/>
+<path d="M14 22L13 22 13 21 14 21Z" fill="#c42e00"/>
+<path d="M10 22L9 22 9 21 10 21Z" fill="#c42e00"/>
+<path d="M4 6L3 6 3 5 4 5Z" fill="#c42e00"/>
+<path d="M4 4L3 4 3 3 4 3Z" fill="#c42e00"/>
+<path d="M4 12L3 12 3 11 4 11Z" fill="#c42e00"/>
+<path d="M4 16L3 16 3 15 4 15Z" fill="#c42e00"/>
+<path d="M4 22L3 22 3 21 4 21Z" fill="#c42e00"/>
+<path d="M4 10L3 10 3 9 4 9Z" fill="#c42e00"/>
+<path d="M4 14L3 14 3 13 4 13Z" fill="#c42e00"/>
+<path d="M4 18L3 18 3 17 4 17Z" fill="#c42e00"/>
+<path d="M20 22L19 22 19 21 20 21Z" fill="#c42e00"/>
+<path d="M16 22L15 22 15 21 16 21Z" fill="#c42e00"/>
+<path d="M12 22L11 22 11 21 12 21Z" fill="#c42e00"/>
+<path d="M8 22L7 22 7 21 8 21Z" fill="#c42e00"/>
+<path d="M9 3L10 3 10 4 9 4Z" fill="#c42e00"/>
+<path d="M13 3L14 3 14 4 13 4Z" fill="#c42e00"/>
+<path d="M17 3L18 3 18 4 17 4Z" fill="#c42e00"/>
+<path d="M21 17L22 17 22 18 21 18Z" fill="#c42e00"/>
+<path d="M4 20L3 20 3 19 4 19Z" fill="#c42e00"/>
+<path d="M21 19L22 19 22 20 21 20Z" fill="#c42e00"/>
+<path d="M21 21L22 21 22 22 21 22Z" fill="#c42e00"/>
+<path d="M21 13L22 13 22 14 21 14Z" fill="#c42e00"/>
+<path d="M21 9L22 9 22 10 21 10Z" fill="#c42e00"/>
+<path d="M21 3L22 3 22 4 21 4Z" fill="#c42e00"/>
+<path d="M21 15L22 15 22 16 21 16Z" fill="#c42e00"/>
+<path d="M21 11L22 11 22 12 21 12Z" fill="#c42e00"/>
+<path d="M21 7L22 7 22 8 21 8Z" fill="#c42e00"/>
+<path d="M4 8L3 8 3 7 4 7Z" fill="#c42e00"/>
+<path d="M4 6L3 6 3 5 4 5Z" fill="#c42e00"/>
+<path d="M21 5L22 5 22 6 21 6Z" fill="#c42e00"/>
+<path d="M7 3L8 3 8 4 7 4Z" fill="#c42e00"/>
+<path d="M6 22L5 22 5 21 6 21Z" fill="#c42e00"/>
+<path d="M5 3L6 3 6 4 5 4Z" fill="#c42e00"/>
+<path d="M11 3L12 3 12 4 11 4Z" fill="#c42e00"/>
+<path d="M15 3L16 3 16 4 15 4Z" fill="#c42e00"/>
+<path d="M19 3L20 3 20 4 19 4Z" fill="#c42e00"/>
+<path d="M16 11.98L16.998 11.98 16.998 11 16 11Z" fill="#cc6037"/>
+<path d="M16 13.986L16.998 13.986 16.998 13.006 16 13.006Z" fill="#4b995f"/>
+<path d="M16 15.992L16.998 15.992 16.998 15.012 16 15.012Z" fill="#2c6eb2"/>
+<path d="M18.355 11.353L19.329 11.353" fill="none" stroke="#000" stroke-opacity="0.7" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+<path d="M18.355 13.497L19.589 13.497" fill="none" stroke="#000" stroke-opacity="0.7" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+<path d="M18.355 15.641L19.641 15.641" fill="none" stroke="#000" stroke-opacity="0.7" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+<path d="M12 14L11.001 14 11.001 17 12 17Z" fill="#000" stroke="#012859" stroke-width="2"/>
+<path d="M10.001 12L9.002 12 9.002 17 10.001 17Z" fill="#000" stroke="#0f6124" stroke-width="2"/>
+<path d="M8.002 13L7.003 13 7.003 17 8.002 17Z" fill="#000" stroke="#740000" stroke-width="2"/>
+<path d="M11.001 17L12 17 12 14 11.001 14Z" fill="url(#g1)"/>
+<path d="M9.002 17L10.001 17 10.001 12.001 9.002 12.001Z" fill="url(#g2)"/>
+<path d="M7.003 17L8.002 17 8.002 13 7.003 13Z" fill="url(#g3)"/>
+<path d="M14 19L13 19 13 18 14 18Z" fill="#000"/>
+<path d="M10 19L9 19 9 18 10 18Z" fill="#000"/>
+<path d="M6 11L5 11 5 10 6 10Z" fill="#000"/>
+<path d="M6 15L5 15 5 14 6 14Z" fill="#000"/>
+<path d="M6 19L5 19 5 18 6 18Z" fill="#000"/>
+<path d="M14 17L7 17 7 10 6 10 6 17 6 18 7 18 14 18Z" fill="#000"/>
+<path d="M9.773 7.698L9.46 6.862C9.395 6.673 9.349 6.501 9.302 6.332L9.29 6.332C9.246 6.501 9.196 6.682 9.133 6.858L8.828 7.698ZM8.745 7.991L8.418 8.905 8.001 8.905 9.066 6.001 9.553 6.001 10.625 8.905 10.191 8.905 9.855 7.991Z" fill="#000"/>
+<path d="M11.487 8.669C11.571 8.682 11.682 8.687 11.827 8.687 12.247 8.687 12.632 8.544 12.632 8.122 12.632 7.73 12.264 7.562 11.823 7.562L11.487 7.562ZM11.487 7.281L11.855 7.281C12.278 7.281 12.53 7.07 12.53 6.79 12.53 6.454 12.255 6.315 11.846 6.315 11.659 6.315 11.553 6.329 11.487 6.341ZM11.085 6.092C11.26 6.052 11.544 6.026 11.823 6.026 12.227 6.026 12.488 6.092 12.678 6.237 12.841 6.351 12.944 6.523 12.944 6.751 12.944 7.035 12.739 7.281 12.413 7.39L12.413 7.401C12.711 7.466 13.059 7.694 13.059 8.126 13.059 8.376 12.954 8.565 12.79 8.708 12.576 8.893 12.221 8.98 11.712 8.98 11.432 8.98 11.217 8.962 11.085 8.945Z" fill="#000"/>
+<path d="M15.79 8.862C15.645 8.93 15.343 9.001 14.962 9.001 14.079 9.001 13.419 8.483 13.419 7.526 13.419 6.613 14.083 6.001 15.055 6.001 15.441 6.001 15.693 6.079 15.8 6.13L15.696 6.436C15.548 6.367 15.33 6.315 15.069 6.315 14.334 6.315 13.847 6.751 13.847 7.514 13.847 8.229 14.287 8.681 15.046 8.681 15.298 8.681 15.548 8.635 15.711 8.561Z" fill="#000"/>
+</svg>

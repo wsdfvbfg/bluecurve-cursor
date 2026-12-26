@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16">
+<defs>
+<linearGradient id="g1" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-9.72275 -6.1407 6.1407 -9.72275 12.1874 10.6447)"><stop offset="0" stop-color="#4c8bca"/><stop offset="1" stop-color="#b7e9ff"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(7.37059 6.29221 -6.29221 7.37059 5.4827 5.8496)"><stop offset="0" stop-color="#4c8bca"/><stop offset="1" stop-color="#b7e9ff"/></linearGradient>
+<linearGradient id="g3" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(5 0 0 -5 9 5)"><stop offset="0" stop-color="#ebb310"/><stop offset="0.1685" stop-color="#f9e917"/><stop offset="0.2809" stop-color="#f6f8b2"/><stop offset="0.3876" stop-color="#f9e917"/><stop offset="1" stop-color="#d68112"/></linearGradient>
+<linearGradient id="g4" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(5 0 0 -5 2 11)"><stop offset="0" stop-color="#ebb310"/><stop offset="0.1685" stop-color="#f9e917"/><stop offset="0.2809" stop-color="#f6f8b2"/><stop offset="0.3876" stop-color="#f9e917"/><stop offset="1" stop-color="#d68112"/></linearGradient>
+</defs>
+<path d="M3.75 11.25L12.251 11.25 12.251 4.75 3.75 4.75Z" fill="url(#g1)"/>
+<path d="M3.75 11.25L12.25 11.25 12.25 4.75 3.75 4.75Z" fill="none" stroke="#000" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4.909 10.833L11.864 10.833 11.864 5.824 4.909 5.824Z" fill="url(#g2)"/>
+<g opacity="0.75">
+<path d="M14 3L9 3 9 7 14 7Z" fill="#000" stroke="#000" stroke-width="2"/>
+<path d="M14 3L9 3 9 7 14 7Z" fill="url(#g3)"/>
+<image x="9" y="3" width="5" height="4" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAQCAYAAAAWGF8bAAAAPklEQVR4nO3MsQ3AUAjE0EtKzP6zMBgSgiZZIUX0Kyy5fVdEPGYmQO4uQICqSpmp7tbMfP7Wzy244IILngFfRSgs0pODM5oAAAAASUVORK5CYII="/>
+</g>
+<g opacity="0.75">
+<path d="M7 9L2 9 2 13 7 13Z" fill="#000" stroke="#000" stroke-width="2"/>
+<path d="M7 9L2 9 2 13 7 13Z" fill="url(#g4)"/>
+<image x="2" y="9" width="5" height="4" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAQCAYAAAAWGF8bAAAAPklEQVR4nO3MsQ3AUAjE0EtKzP6zMBgSgiZZIUX0Kyy5fVdEPGYmQO4uQICqSpmp7tbMfP7Wzy244IILngFfRSgs0pODM5oAAAAASUVORK5CYII="/>
+</g>
+</svg>

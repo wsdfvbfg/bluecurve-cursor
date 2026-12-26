@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48">
+<defs>
+<linearGradient id="g1" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-26.81651 -26.81651 26.81651 -26.81651 38.7257 38.5039)"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#dcddde"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-19.83375 0 0 -19.83375 35.8411 37.8241)"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient>
+<linearGradient id="g3" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0 20.03438 -20.03438 0 13.0023 12.7814)"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient>
+</defs>
+<path d="M42.052 40.829L7.996 40.829 7.996 8.774 42.052 8.774Z" fill="#9c9c9c" stroke="#858585" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M42.052 40.829L7.996 40.829 7.996 8.774 42.052 8.774Z" fill="#fff"/>
+<path d="M9.999 40.829L42.052 40.829 42.052 10.778 9.999 10.778Z" fill="url(#g1)"/>
+<path d="M16.007 12.781L38.043 12.781 38.043 33.827 16.007 33.827Z" fill="#808080"/>
+<path d="M18.165 15.008L38.043 15.008 38.043 33.827 18.165 33.827Z" fill="#ababab"/>
+<path d="M16.007 38.826L38.044 38.826 38.044 36.823 16.007 36.823Z" fill="url(#g2)"/>
+<path d="M12.001 34.819L14.004 34.819 14.004 12.782 12.001 12.782Z" fill="url(#g3)"/>
+<g opacity="0.25">
+<path d="M23.023 12.784L23.023 33.82" fill="none" stroke="#fff" stroke-width="1" stroke-miterlimit="1"/>
+<path d="M31.045 12.784L31.045 33.82" fill="none" stroke="#fff" stroke-width="1" stroke-miterlimit="1"/>
+<path d="M37.059 19.803L16.023 19.803" fill="none" stroke="#fff" stroke-width="1" stroke-miterlimit="1"/>
+<path d="M37.059 27.817L16.023 27.817" fill="none" stroke="#fff" stroke-width="1" stroke-miterlimit="1"/>
+</g>
+<path d="M16.426 33.829C18.04 33.101 25.328 29.767 29.865 25.054 35.169 19.543 37.211 13.562 37.211 13.562" fill="none" stroke="#000" stroke-width="0.75" stroke-miterlimit="1"/>
+</svg>

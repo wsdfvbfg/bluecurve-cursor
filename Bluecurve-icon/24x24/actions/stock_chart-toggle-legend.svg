@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24" height="24" viewBox="0 0 24 24">
+<g opacity="0.25">
+<image x="2" y="2" width="22" height="22" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABYAAAAWCAYAAADEtGw7AAAA3klEQVR4nO3VsUoEMRDG8V+WPblCQe56e32Bq31y38HC6+1PhFMQb8lYbKJrtxEOm/1gCCQz/0ym+JIiAqSUklF1bVVAFGCKCCmlDj3WZe0aoRkDPjBERE6lwxW2uMEGFw2dBz7xgmcccOrL4bpA73GHy0bwG57wgPcKTsbnb3GLHa7NH0fGa7ngsbBS7bgzjuOqQDeNYKV2Vev6SUKddzeJueom9d8bZ9ECXsAL+D/AU6+IEtmPscxRza/1v8AZJxyNFki7bR4LI1dwGL+VA/ZGh/qL0e8LY0Cc7Wv6Ag2gRRi82CAPAAAAAElFTkSuQmCC"/>
+</g>
+<path d="M19.999 21L4.001 21 4.001 4.001 19.999 4.001Z" fill="#9c9c9c" stroke="#858585" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M19.999 21L4.001 21 4.001 4.001 19.999 4.001Z" fill="#fff"/>
+<path d="M6 8.982L9 8.982 9 6 6 6Z" fill="#cc6037"/>
+<path d="M6 13.991L9 13.991 9 11.009 6 11.009Z" fill="#4b995f"/>
+<path d="M6 19L9 19 9 16.018 6 16.018Z" fill="#2c6eb2"/>
+<path d="M10.356 7.657L12.54 7.657" fill="none" stroke="#000" stroke-opacity="0.7" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+<path d="M13.802 7.657L17.583 7.657" fill="none" stroke="#000" stroke-opacity="0.7" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+<path d="M10.356 12.655L13.123 12.655" fill="none" stroke="#000" stroke-opacity="0.7" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+<path d="M13.158 12.655L14.923 12.655" fill="none" stroke="#000" stroke-opacity="0.7" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+<path d="M15.622 12.655L17.583 12.655" fill="none" stroke="#000" stroke-opacity="0.7" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+<path d="M10.356 17.654L13.239 17.654" fill="none" stroke="#000" stroke-opacity="0.7" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+<path d="M14.046 17.654L17.723 17.654" fill="none" stroke="#000" stroke-opacity="0.7" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+</svg>

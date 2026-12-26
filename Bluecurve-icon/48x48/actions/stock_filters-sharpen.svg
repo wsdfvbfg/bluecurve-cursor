@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48">
+<defs>
+<radialGradient id="g1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(22.77407 0 0 21.50743 26.214 35.3381)"><stop offset="0" stop-color="#b7e9ff"/><stop offset="0.0899" stop-color="#b7e9ff"/><stop offset="1" stop-color="#4c8bca"/></radialGradient>
+<radialGradient id="g2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(14.16684 0 0 14.16684 23.6927 36.823)"><stop offset="0" stop-color="#b7e9ff"/><stop offset="0.0899" stop-color="#b7e9ff"/><stop offset="1" stop-color="#4c8bca"/></radialGradient>
+<radialGradient id="g3" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(17.03224 0 0 17.03224 22.6883 44.8348)"><stop offset="0" stop-color="#b7e9ff"/><stop offset="0.0899" stop-color="#b7e9ff"/><stop offset="1" stop-color="#4c8bca"/></radialGradient>
+</defs>
+<g opacity="0.3">
+<image x="12" y="27" width="27" height="19" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABsAAAATCAYAAABhh3Y4AAABfklEQVR4nLXVXWvUUBCA4efUbLTQIloq9qKUFhRstTdCL/z/t4J/QQU/kBUVQdnWjBeZtNl0qxt3nZtDksl5807mnFMiwrqilFL61zGYvKwDlpANVKjz9gznEdGsDVZK2cAEW7iPHQQ+4hN+dMB/hvVsNvEAh3iU4zle4SXeYRYRUa0A6Wz2cIozPMFDfMdtfMBUW1KjYIOS7eAgAWcJ3EvTL3iNu5lfsJzZDSV7jGc5Hub9zXylTrMOZCmzns226yU7SMOtzNlAk4AynOtG2AKbIxybL1kfcm3ypWB/sDkxX7KlIAthS9ps92xGxSXsP9nM5VU9UN/mZEWbkvm1XkdWWboJdvEcLxJ2NLCh7bS/ReCWtnl280M/l1Karox1PjjGU+wn5Kdc/SMi8p1au5vcw3vMql7CL3zDG3w1cncZRKPdRabafTK4WnwT7eLcz7E2oqUXRGc3xdsOWiKia5AKd3Ic3dYLosGF9ldcRERzecT0TtlVjIYRXJ3YvwHUW2YVF23g+wAAAABJRU5ErkJggg=="/>
+</g>
+<path d="M18.507 26.031L14.365 38.826 22.649 38.826 30.93 38.826 26.786 26.031 22.649 13.237Z" fill="url(#g1)"/>
+<path d="M22.648 13.237L26.786 26.03 30.93 38.826 22.648 38.826 14.365 38.826 18.506 26.03 22.648 13.237Z" fill="none" stroke="#000" stroke-width="2" stroke-linecap="square" stroke-miterlimit="14"/>
+<path d="M18.507 25.801L14.365 38.826 22.649 38.826 30.93 38.826 26.786 25.801 22.649 12.782Z" fill="url(#g2)"/>
+<path d="M20.509 25.799L18.369 38.824 22.646 38.824 26.921 38.824 24.783 25.799 22.646 12.779Z" fill="url(#g3)"/>
+</svg>

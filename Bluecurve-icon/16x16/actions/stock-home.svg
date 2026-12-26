@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16">
+<defs>
+<mask id="m1" maskUnits="userSpaceOnUse" x="2" y="2" width="12" height="12"><path d="M5.621 6.044L3.806 7.436 3.806 12.803 12.991 12.803 12.991 7.436 11.176 6.043 8.398 3.915Z" fill="#fff"/></mask>
+<linearGradient id="g1" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(2.71379 0 0 2.46394 7.377 11.1663)"><stop offset="0" stop-color="#ccc"/><stop offset="1" stop-color="#fff"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-6.52039 0 0 -6.52039 8.5519 5.4294)"><stop offset="0" stop-color="#999"/><stop offset="1" stop-color="#4d4d4d"/></linearGradient>
+</defs>
+<path d="M13.852 8.316L13.308 6.402 7.569 2 1.828 6.402 1.828 6.947 2.915 9.402 3.001 9.336 3.001 11.567 3.806 12.803 12.992 12.803 12.992 8.22 13.852 8.859 13.852 8.316Z" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12.991 7.436L11.176 6.043 8.398 3.915 5.621 6.043 3.806 7.436 3.806 12.803 12.991 12.803Z" fill="#b45b15" fill-rule="evenodd"/>
+<path d="M3.807 12.803L3.001 11.567 3.001 6.2 3.807 7.436Z" fill="#e48446" fill-rule="evenodd"/>
+<g mask="url(#m1)"><path d="M13.309 8.032L7.569 3.632 1.829 8.032 2.914 10.491 8.655 6.088 13.853 9.946Z" fill="#9c3e0d" fill-rule="evenodd"/></g>
+<g mask="url(#m1)"><path d="M10.091 12.825L7.377 12.824 7.377 9.039 10.091 9.039Z" fill="#9c3e0d" fill-rule="evenodd"/></g>
+<g mask="url(#m1)"><path d="M10.091 12.825L7.377 12.824 7.377 9.039 10.091 9.039 10.091 12.825Z" fill="none" stroke="#9c3e0d" stroke-width="2" stroke-miterlimit="3.86"/></g>
+<path d="M7.377 12.803L10.091 12.803 10.091 9.039 7.377 9.039Z" fill="url(#g1)"/>
+<g mask="url(#m1)"><path d="M8.6 10.846C8.6 11.007 8.469 11.139 8.307 11.139 8.146 11.139 8.014 11.007 8.014 10.846 8.014 10.684 8.146 10.554 8.307 10.554 8.469 10.554 8.6 10.684 8.6 10.846" fill="#000"/></g>
+<path d="M3.807 9.807L3.001 8.571 3.001 6.943 3.807 8.179Z" fill="#b45b15" fill-rule="evenodd"/>
+<path d="M13.852 8.316L13.308 6.402 7.569 2.544 1.828 6.402 1.828 6.947 2.915 9.402 8.654 5.002 13.852 8.859Z" fill="#333" fill-rule="evenodd"/>
+<path d="M1.828 6.402L2.915 8.859 8.655 4.457 7.568 2Z" fill="url(#g2)"/>
+<path d="M13.852 8.316L8.654 4.457 7.569 2 13.308 6.402Z" fill="#474747" fill-rule="evenodd"/>
+</svg>

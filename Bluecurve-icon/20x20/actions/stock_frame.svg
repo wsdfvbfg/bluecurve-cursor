@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="20" height="20" viewBox="0 0 20 20">
+<defs>
+<linearGradient id="g1" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-7.92336 -7.92336 7.92336 -7.92336 14.1089 13.9863)"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#dcddde"/></linearGradient>
+</defs>
+<path d="M14.944 14.821L4.935 14.821 4.935 4.812 14.944 4.812Z" fill="#9c9c9c" stroke="#858585" stroke-width="2"/>
+<path d="M14.944 14.821L4.935 14.821 4.935 4.812 14.944 4.812Z" fill="#fff"/>
+<path d="M5.769 14.821L14.944 14.821 14.944 5.646 5.769 5.646Z" fill="url(#g1)"/>
+<path d="M4.935 4.812L3.267 4.812 3.267 3.144 4.935 3.144Z" fill="#000"/>
+<path d="M16.611 4.812L14.943 4.812 14.943 3.144 16.611 3.144Z" fill="#000"/>
+<path d="M16.611 16.49L14.943 16.49 14.943 14.822 16.611 14.822Z" fill="#000"/>
+<path d="M4.935 16.49L3.267 16.49 3.267 14.822 4.935 14.822Z" fill="#000"/>
+</svg>

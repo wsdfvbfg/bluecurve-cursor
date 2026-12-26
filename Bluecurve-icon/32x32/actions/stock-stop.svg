@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="32" height="32" viewBox="0 0 32 32">
+<defs>
+<linearGradient id="g1" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(6.53646 7.50695 -7.50695 6.53646 8.4958 7.3752)"><stop offset="0" stop-color="#f3403f"/><stop offset="0.2857" stop-color="#d82f2d"/><stop offset="0.5714" stop-color="#c0201d"/><stop offset="0.7143" stop-color="#b61a16"/><stop offset="0.8571" stop-color="#ad1410"/><stop offset="1" stop-color="#a6100c"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-8.54207 -10.74225 10.74225 -8.54207 20.9338 22.6852)"><stop offset="0" stop-color="#f33735"/><stop offset="0.2857" stop-color="#d82623"/><stop offset="0.5714" stop-color="#c01612"/><stop offset="0.7143" stop-color="#b60f0b"/><stop offset="0.8571" stop-color="#ad0905"/><stop offset="1" stop-color="#a60500"/></linearGradient>
+</defs>
+<path d="M11.055 28.088L4 21.033 4 11.056 11.055 4 21.032 4 28.089 11.056 28.089 21.033 21.032 28.088Z" fill="#c00"/>
+<path d="M11.055 28.088L4 21.033 4 11.056 11.055 4 21.032 4 28.089 11.056 28.089 21.033 21.032 28.088 11.055 28.088Z" fill="none" stroke="#000" stroke-width="2"/>
+<path d="M11.055 4L4 11.056 4 21.033 11.055 28.088 21.031 28.088 28.089 21.033 28.089 11.056 21.031 4Z" fill="url(#g1)"/>
+<path d="M11.778 5.396L4.721 12.452 4.721 21.754 11.055 28.088 21.031 28.088 28.089 21.033 28.089 11.733 21.754 5.396Z" fill="url(#g2)"/>
+<path d="M11.01 11.222L21.415 21.628" fill="none" stroke="#730a08" stroke-width="5.594" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M21.415 11.222L11.01 21.628" fill="none" stroke="#730a08" stroke-width="5.594" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M11.01 11.222L21.415 21.628" fill="none" stroke="#f2f2f2" stroke-width="3.729" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M21.415 11.222L11.01 21.628" fill="none" stroke="#f2f2f2" stroke-width="3.729" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M10.466 10.681L20.871 21.084" fill="none" stroke="#fff" stroke-width="1.119" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20.871 10.681L10.466 21.084" fill="none" stroke="#fff" stroke-width="1.119" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48">
+<defs>
+<linearGradient id="g1" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-12.02127 -12.02127 12.02127 -12.02127 29.8253 38.5193)"><stop offset="0" stop-color="#555b91"/><stop offset="1" stop-color="#a4aad9"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-22.037 6.01008 -6.01008 -22.037 34.5072 24.4829)"><stop offset="0" stop-color="#00073d"/><stop offset="0.1292" stop-color="#00073d"/><stop offset="1" stop-color="#a4aad9"/></linearGradient>
+</defs>
+<g opacity="0.25">
+<image x="6" y="20" width="38" height="26" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACYAAAAaCAYAAADbhS54AAABkUlEQVR4nMWXTVLDMAxGnzrdEXOEtmt+jlD2DCsOwAE4Fxt2bHoCOALTA6Q3KClrsbDSMSG4duOmmvGk4zTOG+mTIomqMsRERNrfOvSw8NwhZ4mIA+bABfAN1KranBXMoO6AJ2AGbIAX4L0E3PRIKAEWBnUPOOAaqOz+YLijwAzkypYDBLjEe5AScNlgFsIl3lsLgwqBi8BlgQW6erar6/lbEbhksESo/+A+gCannCSBZUL1wVXAWkTSy4mqRhdeQ7fAK7AFNHN9AZ/2/APgDr1TVZM81s3AXGtLyYyMchIFO5CBOZZfTiIhdHjXr/DhyA1hLLQrDoR1bKhkuHNAJcH90ljnG7jkOLGnWrQQd8U/NAOLwU2DzVIZWAZuZF3F1hZfhG8AmZiu5oyjq5g5giI8sc3KNs8FpUCD74J38Ff87df/lPrqdhg7oAbW+Na8VlWdBjfXBlThQ1udAKqF2AV7NfBm7993H6KqiEiFz8QW6tGupa2FqPtgw35tPyUF8+HYHuudR3vHt3CILW2pXewPgNadDoeqljUAAAAASUVORK5CYII="/>
+</g>
+<path d="M13.824 22.06L5.736 36.07C5.736 39.115 12.979 41.583 21.914 41.583L21.914 41.583C30.85 41.583 38.092 39.115 38.092 36.07L38.092 36.07 30.004 22.06 21.914 8.05Z" fill="url(#g1)"/>
+<path d="M30.004 22.06L21.914 8.05 13.824 22.06 5.736 36.07C5.736 39.114 12.979 41.584 21.914 41.584 30.849 41.584 38.092 39.114 38.092 36.07L30.004 22.06Z" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M17.62 24.721L11.464 35.386C11.464 37.702 16.978 39.58 23.776 39.58L23.776 39.58C30.575 39.58 36.089 37.702 36.089 35.386L36.089 35.386 29.933 24.721 23.776 14.06Z" fill="url(#g2)"/>
+</svg>

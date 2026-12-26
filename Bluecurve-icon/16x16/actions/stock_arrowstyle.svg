@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16">
+<path d="M6.891 6.685L6.891 7.999 3.159 5.668 6.891 3.333 6.891 4.682" fill="#000"/>
+<path d="M13 5.667L6.627 5.667" fill="none" stroke="#000" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+<path d="M11.06 11.352L11.06 12.666 7.328 10.335 11.06 8.002 11.06 9.35" fill="#000"/>
+<path d="M11.992 10.335L13.857 9.168 13.857 8.001 10.126 10.335 13.857 12.665 13.857 11.5Z" fill="#000"/>
+<path d="M11.301 10.334L4 10.334" fill="none" stroke="#000" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+</svg>

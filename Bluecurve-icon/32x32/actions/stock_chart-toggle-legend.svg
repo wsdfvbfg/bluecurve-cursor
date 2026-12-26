@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="32" height="32" viewBox="0 0 32 32">
+<g opacity="0.25">
+<image x="3" y="3" width="28" height="29" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAdCAYAAAC5UQwxAAAA6klEQVR4nO3XsUoEMRSF4S/DrGyhILu9vb6AtU/uO1i4vf2KsAriDrkWSXSsZxgs5kAIJOH83JsiJykiQEopKWrzXAqICkoRIaXUoce2zt1MsIwBnxgiIielog32uMEOF6ZXGvjCK15wxLmvm9sKe8AdLmcCvuMZj/howKS0cY9b3OPa9LZmvFXwU2WkVmGntPWqwnYzAVXPTfPrRwfafXajMVXdyPdnYVGtwBW4AlfgClyB/xA4foCjjuz3tZ6i5tN8/wAzzjgpOYT5Ms2peucGDCU7HnFQ4sCcqe1QvQfE4rl0+eS99N/iG3pEWB6VBcQ7AAAAAElFTkSuQmCC"/>
+</g>
+<path d="M26.429 28.029L5.09 28.029 5.09 5.355 26.429 5.355Z" fill="#9c9c9c" stroke="#858585" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M26.429 28.029L5.09 28.029 5.09 5.355 26.429 5.355Z" fill="#fff"/>
+<path d="M7.756 11.999L11.757 11.999 11.757 8.021 7.756 8.021Z" fill="#cc6037"/>
+<path d="M7.756 18.68L11.757 18.68 11.757 14.702 7.756 14.702Z" fill="#4b995f"/>
+<path d="M7.756 25.361L11.757 25.361 11.757 21.383 7.756 21.383Z" fill="#2c6eb2"/>
+<path d="M13.567 10.232L16.48 10.232" fill="none" stroke="#000" stroke-opacity="0.7" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+<path d="M18.163 10.232L23.207 10.232" fill="none" stroke="#000" stroke-opacity="0.7" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+<path d="M13.567 16.898L17.257 16.898" fill="none" stroke="#000" stroke-opacity="0.7" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+<path d="M17.304 16.898L19.658 16.898" fill="none" stroke="#000" stroke-opacity="0.7" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+<path d="M20.591 16.898L23.207 16.898" fill="none" stroke="#000" stroke-opacity="0.7" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+<path d="M13.567 23.566L17.413 23.566" fill="none" stroke="#000" stroke-opacity="0.7" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+<path d="M18.488 23.566L23.392 23.566" fill="none" stroke="#000" stroke-opacity="0.7" stroke-width="0.712" stroke-linecap="round" stroke-miterlimit="3.86"/>
+</svg>

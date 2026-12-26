@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24" height="24" viewBox="0 0 24 24">
+<defs>
+<radialGradient id="g1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(10.63073 0 0 10.63073 8.0008 8.9998)"><stop offset="0" stop-color="#ffbca2"/><stop offset="0.0056" stop-color="#ffbca2"/><stop offset="0.6067" stop-color="#c40000"/><stop offset="1" stop-color="#740000"/></radialGradient>
+</defs>
+<g opacity="0.25">
+<image x="5" y="15" width="17" height="8" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABEAAAAICAYAAAAftBSpAAAAZElEQVR4nK2RsQnAMBADT8Glh3CfATJWZslw7jOEe6V5t8EPVinQcfzLNgCSRDKOsWwjqQINqAnGAF7bo4RBA27gBFaMDHTgkdRLlDUAVwIydxzL8j+ZJiP0SJj02O05rHa8+AM1xCoP4x7ZwwAAAABJRU5ErkJggg=="/>
+</g>
+<path d="M4.489 11.989C4.489 16.131 7.848 19.489 11.99 19.489L11.99 19.489C16.131 19.489 19.489 16.131 19.489 11.989L19.489 11.989C19.489 7.847 16.131 4.49 11.99 4.49L11.99 4.49C7.848 4.49 4.489 7.847 4.489 11.989" fill="url(#g1)"/>
+<path d="M19.489 11.989C19.489 16.131 16.131 19.489 11.989 19.489 7.847 19.489 4.489 16.131 4.489 11.989 4.489 7.847 7.847 4.489 11.989 4.489 16.131 4.489 19.489 7.847 19.489 11.989Z" fill="none" stroke="#000" stroke-width="1"/>
+</svg>

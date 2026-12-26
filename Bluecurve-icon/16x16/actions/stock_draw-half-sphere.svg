@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16">
+<defs>
+<radialGradient id="g1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(5.75356 0 0 5.5637 5.3332 9.6446)"><stop offset="0" stop-color="#b7e9ff"/><stop offset="0.0056" stop-color="#b7e9ff"/><stop offset="0.6067" stop-color="#4c8bca"/><stop offset="1" stop-color="#195fa8"/></radialGradient>
+<radialGradient id="g2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(5.75356 0 0 5.5637 5.3332 9.6446)"><stop offset="0" stop-color="#e2be89"/><stop offset="0.0056" stop-color="#e2be89"/><stop offset="0.6067" stop-color="#c96b00"/><stop offset="1" stop-color="#6b3200"/></radialGradient>
+<linearGradient id="g3" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1.31034 5.2414 -5.2414 1.31034 7.2882 5.4274)"><stop offset="0" stop-color="#e2be89"/><stop offset="0.0056" stop-color="#e2be89"/><stop offset="0.6067" stop-color="#c96b00"/><stop offset="1" stop-color="#6b3200"/></linearGradient>
+</defs>
+<g opacity="0.25">
+<image x="2" y="9" width="13" height="7" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAA0AAAAHCAYAAADTcMcaAAAAb0lEQVR4nI3QsQ3CQBBE0beSwyvCMeS0RS30QEsmxjX48iE5Zwaz2a7ma7S/koCqKieTEa4kqqphRvvBdLyT9Gk0zLjjiqPGYMGjqpZpHBsuuH2BNqz7skMdrwEcQSueWJPk35/6ADaGCM7t7ebgA8ZkLnBVufV4AAAAAElFTkSuQmCC"/>
+</g>
+<path d="M2.992 8.19C2.992 10.861 5.23 13.027 7.992 13.027L7.992 13.027C10.753 13.027 12.992 10.861 12.992 8.19L12.992 8.19Z" fill="url(#g1)"/>
+<path d="M7.992 13.026C10.753 13.026 12.992 10.86 12.992 8.19L2.992 8.19C2.992 10.86 5.23 13.026 7.992 13.026Z" fill="none" stroke="#000" stroke-width="2"/>
+<path d="M12.992 8.243C12.992 8.955 10.754 9.532 7.993 9.532 5.23 9.532 2.992 8.955 2.992 8.243 2.992 7.531 5.23 6.953 7.993 6.953 10.754 6.953 12.992 7.531 12.992 8.243Z" fill="none" stroke="#000" stroke-width="2"/>
+<path d="M2.992 8.19C2.992 10.861 5.23 13.027 7.992 13.027L7.992 13.027C10.753 13.027 12.992 10.861 12.992 8.19L12.992 8.19Z" fill="url(#g2)"/>
+<path d="M2.992 8.243C2.992 8.955 5.23 9.532 7.993 9.532L7.993 9.532C10.753 9.532 12.992 8.955 12.992 8.243L12.992 8.243C12.992 7.531 10.753 6.953 7.993 6.953L7.993 6.953C5.23 6.953 2.992 7.531 2.992 8.243" fill="url(#g3)"/>
+</svg>
