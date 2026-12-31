@@ -1,1 +1,1 @@
-This theme is built from neeeeow/Bluecurve
+This theme is built from [neeeeow/Bluecurve](https://github.com/neeeeow/Bluecurve)
